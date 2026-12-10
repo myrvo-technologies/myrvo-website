@@ -1,3 +1,4 @@
+import usePageMeta from "../usePageMeta.js";
 import { useState } from "react";
 import Icon from "../components/Icon.jsx";
 
@@ -5,6 +6,7 @@ const WEB3FORMS_ENDPOINT = "https://api.web3forms.com/submit";
 const ACCESS_KEY = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY;
 
 export default function Contact() {
+  usePageMeta("Contact", "Contact MYRVO® Technologies at info@myrvo.tech. Tell us about your project and we'll reply within one business day.");
   const [form, setForm] = useState({ name: "", email: "", message: "" });
   const [errors, setErrors] = useState({});
   const [sent, setSent] = useState(false);
@@ -109,9 +111,11 @@ export default function Contact() {
                 <div>
                   <h4>Registered office</h4>
                   <p>
-                    Chandos Business Centre, 87A Warwick Street,
+                    Chandos Business Centre,{" "}
+                    <span className="nowrap">87A Warwick Street,</span>
                     <br />
-                    Leamington Spa, Warwickshire, CV32 4RJ
+                    Leamington Spa, Warwickshire,{" "}
+                    <span className="nowrap">CV32 4RJ</span>
                   </p>
                 </div>
               </div>

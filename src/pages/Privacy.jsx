@@ -1,13 +1,15 @@
+import usePageMeta from "../usePageMeta.js";
 import { Link } from "react-router-dom";
 
 export default function Privacy() {
+  usePageMeta("Privacy Policy", "How MYRVO® Technologies collects, uses and protects your personal data.");
   return (
     <>
       <section className="page-hero">
         <div className="container">
           <span className="eyebrow">Legal</span>
           <h1>Privacy Policy</h1>
-          <p>Last updated: {new Date().toLocaleDateString("en-GB", { year: "numeric", month: "long", day: "numeric" })}</p>
+          <p>Last updated: 10 December 2026</p>
         </div>
       </section>
 

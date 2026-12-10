@@ -9,8 +9,9 @@ export default function Footer() {
         <div className="footer-grid">
           <div>
             <div className="footer-brand">
-              <span>myrvo<sup className="tm">®</sup> technologies</span>
+              <span className="nowrap">myrvo<sup className="tm">®</sup> technologies</span>
             </div>
+            <p className="footer-say">Pronounced MEER-voh</p>
             <p className="footer-tagline">
               AI + SaaS + product engineering studio for modern businesses. We
               build digital solutions for a better tomorrow.

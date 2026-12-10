@@ -1,8 +1,10 @@
+import usePageMeta from "../usePageMeta.js";
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "../AuthContext.jsx";
 
 export default function Signup() {
+  usePageMeta("Create account");
   const { signup, loginWithGoogle, isFirebaseConfigured } = useAuth();
   const navigate = useNavigate();
 

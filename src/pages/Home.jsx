@@ -1,3 +1,4 @@
+import usePageMeta from "../usePageMeta.js";
 import { Link } from "react-router-dom";
 import Icon from "../components/Icon.jsx";
 
@@ -53,17 +54,19 @@ const SERVICES = [
 ];
 
 export default function Home() {
+  usePageMeta(null, "MYRVO® Technologies (MEER-voh) designs and builds business software, AI tools, web portals and mobile apps for growing businesses. Based in Leamington Spa, UK.");
   return (
     <>
       {/* HERO */}
       <section className="hero">
         <div className="container hero-centered">
           <span className="eyebrow">Innovate. Build. Deliver.</span>
-          <h1>Building Digital Solutions for a Better Tomorrow</h1>
+          <h1>AI, SaaS and app engineering from Leamington Spa</h1>
           <p className="lead">
-            MYRVO<sup className="tm">®</sup> Technologies is a forward-thinking technology company
-            delivering innovative software, web, and mobile solutions that
-            empower businesses to grow and succeed.
+            MYRVO<sup className="tm">®</sup> Technologies{" "}
+            <span className="say">(say it <strong>MEER-voh</strong>)</span> designs
+            and builds business software, AI tools, web portals and mobile apps
+            that help growing businesses work smarter.
           </p>
           <div className="hero-cta">
             <Link to="/services" className="btn btn-primary btn-lg">

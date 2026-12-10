@@ -1,3 +1,4 @@
+import usePageMeta from "../usePageMeta.js";
 import { Link } from "react-router-dom";
 import Icon from "../components/Icon.jsx";
 
@@ -9,6 +10,7 @@ const FUTURE_AREAS = [
 ];
 
 export default function Careers() {
+  usePageMeta("Careers", "Careers at MYRVO® Technologies. No roles are open right now, but we're always happy to hear from talented people.");
   return (
     <>
       <section className="page-hero">

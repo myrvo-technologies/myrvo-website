@@ -1,11 +1,13 @@
+import usePageMeta from "../usePageMeta.js";
 export default function Terms() {
+  usePageMeta("Terms of Service", "The terms that govern your use of the MYRVO® Technologies website.");
   return (
     <>
       <section className="page-hero">
         <div className="container">
           <span className="eyebrow">Legal</span>
           <h1>Terms of Service</h1>
-          <p>Last updated: {new Date().toLocaleDateString("en-GB", { year: "numeric", month: "long", day: "numeric" })}</p>
+          <p>Last updated: 10 December 2026</p>
         </div>
       </section>
 

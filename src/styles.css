@@ -405,7 +405,8 @@ main {
   max-width: 780px;
   margin: 0 auto;
   text-align: center;
-  padding: 40px 0 24px;
+  padding-top: 40px;
+  padding-bottom: 24px;
 }
 .hero-centered .eyebrow {
   margin-bottom: 16px;
@@ -1295,3 +1296,69 @@ main {
 
 /* Registered trade mark symbol */
 sup.tm { font-size: 0.55em; vertical-align: super; line-height: 0; margin-left: 0.05em; font-weight: 500; }
+
+/* ---------- Services detail grid (replaces empty picture boxes) ---------- */
+.service-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.service-detail {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: var(--r-xl);
+  padding: 28px;
+}
+.service-detail h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 14px 0 8px;
+}
+.service-detail p {
+  color: var(--text-muted);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+.service-detail ul {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.service-detail li {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  color: var(--text-muted);
+  font-size: 0.9375rem;
+}
+.service-detail li svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--brand);
+}
+@media (max-width: 720px) {
+  .service-detail-grid { grid-template-columns: 1fr; gap: 14px; }
+  .service-detail { padding: 22px; }
+}
+
+/* ---------- Pronunciation + small helpers ---------- */
+.nowrap { white-space: nowrap; }
+.say { white-space: nowrap; }
+.say strong { font-weight: 600; color: var(--text); }
+.pronounce {
+  display: inline-block;
+  font-size: 0.9375rem;
+  color: var(--brand);
+  background: var(--brand-soft);
+  border-radius: 999px;
+  padding: 4px 14px;
+  margin: 0 0 14px;
+}
+.footer-say {
+  font-size: 0.8125rem;
+  color: var(--text-soft);
+  margin: -6px 0 10px;
+}

@@ -1,13 +1,15 @@
+import usePageMeta from "../usePageMeta.js";
 import { Link } from "react-router-dom";
 
 export default function Cookies() {
+  usePageMeta("Cookie Policy", "How MYRVO® Technologies uses cookies on myrvo.tech.");
   return (
     <>
       <section className="page-hero">
         <div className="container">
           <span className="eyebrow">Legal</span>
           <h1>Cookie Policy</h1>
-          <p>Last updated: {new Date().toLocaleDateString("en-GB", { year: "numeric", month: "long", day: "numeric" })}</p>
+          <p>Last updated: 10 December 2026</p>
         </div>
       </section>
 

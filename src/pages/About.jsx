@@ -1,3 +1,4 @@
+import usePageMeta from "../usePageMeta.js";
 import { Link } from "react-router-dom";
 import Icon from "../components/Icon.jsx";
 
@@ -20,12 +21,16 @@ const VALUES = [
 ];
 
 export default function About() {
+  usePageMeta("About", "About MYRVO® Technologies (pronounced MEER-voh): a focused software studio in Leamington Spa building AI, SaaS, web and mobile products.");
   return (
     <>
       <section className="page-hero">
         <div className="container">
           <span className="eyebrow">About Myrvo Technologies</span>
           <h1>We turn ideas into powerful digital experiences.</h1>
+          <p className="pronounce">
+            Myrvo is pronounced <strong>MEER-voh</strong>
+          </p>
           <p>
             Founded to help businesses and startups transform ambitious ideas
             into shipping products — combining creativity, engineering, and
@@ -40,9 +45,9 @@ export default function About() {
           <h2>From an idea to a studio.</h2>
           <p>
             Myrvo started with a simple belief: small, focused teams can build
-            software that out-competes bloated engineering orgs. Today we
-            partner with founders, operators, and enterprise teams to design,
-            build, and scale digital products end-to-end.
+            software that out-competes bloated engineering orgs. We work with
+            founders and growing businesses to design, build and launch digital
+            products end-to-end.
           </p>
           <p>
             From AI-powered tools to mobile apps and cloud platforms — every

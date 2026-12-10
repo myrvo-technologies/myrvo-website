@@ -1,6 +1,8 @@
+import usePageMeta from "../usePageMeta.js";
 import { Link } from "react-router-dom";
 
 export default function NotFound() {
+  usePageMeta("Page not found");
   return (
     <div className="not-found">
       <div>

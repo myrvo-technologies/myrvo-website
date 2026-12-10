@@ -1,3 +1,4 @@
+import usePageMeta from "../usePageMeta.js";
 import { Link } from "react-router-dom";
 import Icon from "../components/Icon.jsx";
 
@@ -6,7 +7,7 @@ const SERVICES = [
     icon: "code",
     title: "Web Development",
     desc: "Modern, fast, secure websites built with the latest frameworks. We deliver pixel-perfect designs that convert visitors into customers.",
-    points: ["React, Next.js, and Vite expertise", "SEO-ready and accessible by default", "Performance-optimised builds"],
+    points: ["Built with React and modern frameworks", "SEO-ready and accessible by default", "Performance-optimised builds"],
   },
   {
     icon: "layout",
@@ -17,8 +18,8 @@ const SERVICES = [
   {
     icon: "mobile",
     title: "Mobile App Development",
-    desc: "Native and cross-platform mobile apps for iOS and Android. From MVP to scale-ready apps with millions of users.",
-    points: ["React Native and Flutter", "App Store and Play Store publishing", "Push notifications and offline support"],
+    desc: "Native and cross-platform mobile apps for iOS and Android. From a first version to an app that is ready to grow.",
+    points: ["Cross-platform builds with React Native", "App Store and Play Store publishing", "Push notifications and offline support"],
   },
   {
     icon: "brain",
@@ -29,8 +30,8 @@ const SERVICES = [
   {
     icon: "cloud",
     title: "Cloud SaaS",
-    desc: "End-to-end SaaS platforms with authentication, billing, dashboards, and scaling baked in from day one.",
-    points: ["Multi-tenant architecture", "Stripe billing and subscriptions", "Auto-scaling on AWS / GCP / Azure"],
+    desc: "SaaS platforms with sign-in, subscriptions and dashboards planned in from day one, so they can grow with your customers.",
+    points: ["Multi-tenant architecture", "Subscription billing integration", "Cloud hosting that scales with demand"],
   },
   {
     icon: "palette",
@@ -61,6 +62,7 @@ function safeIcon(name) {
 }
 
 export default function Services() {
+  usePageMeta("Services", "Web development, web portals, mobile apps, AI systems, SaaS platforms, UI/UX design, automation and interactive apps from MYRVO® Technologies.");
   return (
     <>
       <section className="page-hero">
@@ -77,11 +79,11 @@ export default function Services() {
 
       <section className="section">
         <div className="container">
-          {SERVICES.map((s, i) => (
-            <div className="service-row" key={s.title}>
-              <div className="service-row-text">
+          <div className="service-detail-grid">
+            {SERVICES.map((s) => (
+              <div className="service-detail" key={s.title}>
                 <div className="icon-tile">
-                  <Icon name={safeIcon(s.icon)} size={26} />
+                  <Icon name={safeIcon(s.icon)} size={24} />
                 </div>
                 <h3>{s.title}</h3>
                 <p>{s.desc}</p>
@@ -94,13 +96,8 @@ export default function Services() {
                   ))}
                 </ul>
               </div>
-              <div className="service-visual">
-                <div style={{ textAlign: "center", color: "var(--text-faint)", padding: "24px" }}>
-                  <Icon name={safeIcon(s.icon)} size={72} />
-                </div>
-              </div>
-            </div>
-          ))}
+            ))}
+          </div>
         </div>
       </section>
 

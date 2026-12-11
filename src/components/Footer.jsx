@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import Icon from "./Icon.jsx";
 import InstallApp from "./InstallApp.jsx";
+import SOCIALS from "../socials.js";
 
 export default function Footer() {
   return (
@@ -42,24 +43,19 @@ export default function Footer() {
           <div className="footer-col">
             <h4>Follow Us</h4>
             <div className="socials">
-              <a
-                href="https://www.linkedin.com/company/myrvotech/"
-                className="social"
-                aria-label="Myrvo Technologies on LinkedIn"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <Icon name="linkedin" size={18} />
-              </a>
-              <a
-                href="https://x.com/myrvotech"
-                className="social"
-                aria-label="Myrvo Technologies on X"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <Icon name="x" size={18} />
-              </a>
+              {SOCIALS.filter((s) => s.live).map((s) => (
+                <a
+                  key={s.name}
+                  href={s.url}
+                  className="social"
+                  aria-label={`Myrvo Technologies on ${s.name}`}
+                  title={s.name}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <Icon name={s.icon} size={18} />
+                </a>
+              ))}
               <a href="mailto:info@myrvo.tech" className="social" aria-label="Email Myrvo Technologies">
                 <Icon name="mail" size={18} />
               </a>

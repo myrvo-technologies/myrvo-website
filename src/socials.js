@@ -4,10 +4,10 @@
 const SOCIALS = [
   { name: "LinkedIn", icon: "linkedin", url: "https://www.linkedin.com/company/myrvotech/", live: true },
   { name: "X", icon: "x", url: "https://x.com/myrvotech", live: true },
-  { name: "Instagram", icon: "instagram", url: "https://www.instagram.com/myrvotech/", live: false },
+  { name: "Instagram", icon: "instagram", url: "https://www.instagram.com/myrvotech/", live: true },
   { name: "Facebook", icon: "facebook", url: "https://www.facebook.com/myrvotech", live: false },
-  { name: "YouTube", icon: "youtube", url: "https://www.youtube.com/@myrvotech", live: false },
-  { name: "Pinterest", icon: "pinterest", url: "https://www.pinterest.com/myrvotech/", live: false },
+  { name: "YouTube", icon: "youtube", url: "https://www.youtube.com/@myrvotech", live: true },
+  { name: "Pinterest", icon: "pinterest", url: "https://www.pinterest.com/myrvotech/", live: true },
   { name: "Reddit", icon: "reddit", url: "https://www.reddit.com/user/myrvotech/", live: false },
 ];
 

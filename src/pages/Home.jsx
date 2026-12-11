@@ -54,7 +54,7 @@ const SERVICES = [
 ];
 
 export default function Home() {
-  usePageMeta(null, "MYRVO® Technologies (MEER-voh) designs and builds business software, AI tools, web portals and mobile apps for growing businesses. Based in Leamington Spa, UK.");
+  usePageMeta(null, "MYRVO® Technologies (pronounced MEER-voh) designs and builds business software, AI tools, web portals and mobile apps for growing businesses. Based in Leamington Spa, UK.");
   return (
     <>
       {/* HERO */}
@@ -64,7 +64,7 @@ export default function Home() {
           <h1>AI, SaaS and app engineering from Leamington Spa</h1>
           <p className="lead">
             MYRVO<sup className="tm">®</sup> Technologies{" "}
-            <span className="say">(say it <strong>MEER-voh</strong>)</span> designs
+            <span className="say">(pronounced <strong>MEER-voh</strong>)</span> designs
             and builds business software, AI tools, web portals and mobile apps
             that help growing businesses work smarter.
           </p>

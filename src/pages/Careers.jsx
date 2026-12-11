@@ -19,7 +19,7 @@ export default function Careers() {
           <h1>
             Build the future with{" "}
             <span className="nowrap">
-              Myrvo <span className="h1-say">(MEER-voh)</span>
+              Myrvo <span className="h1-say">(pronounced MEER-voh)</span>
             </span>
           </h1>
           <p>

@@ -1349,7 +1349,7 @@ sup.tm { font-size: 0.55em; vertical-align: super; line-height: 0; margin-left: 
 .nowrap { white-space: nowrap; }
 .say { white-space: nowrap; }
 .h1-say {
-  font-size: 0.5em;
+  font-size: 0.42em;
   font-weight: 600;
   color: var(--brand);
   letter-spacing: 0.02em;

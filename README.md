@@ -198,3 +198,5 @@ The structure is set up so you can extend without rewrites:
 - **Admin panel** route (gate by user claim / role)
 - **AI tools page** (extend `/services` or add a new `/ai-tools` route)
 - **Blog** (add `/blog` route, plug in markdown or a headless CMS)
+
+

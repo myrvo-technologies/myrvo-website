@@ -47,9 +47,9 @@ const SERVICES = [
     desc: "Beautiful, user-friendly designs that provide great user experiences.",
   },
   {
-    icon: "headset",
-    title: "IT Consulting",
-    desc: "We provide expert advice to help you make the right technology decisions.",
+    icon: "robot",
+    title: "AI Systems",
+    desc: "AI chatbots, integrations and automation tools that solve real business problems.",
   },
 ];
 
@@ -62,10 +62,11 @@ export default function Home() {
         <div className="container hero-centered">
           <span className="eyebrow">Innovate. Build. Deliver.</span>
           <h1>AI, SaaS and app engineering from Leamington Spa</h1>
+          <p className="pronounce">
+            MYRVO pronounced as <strong>MEER-voh</strong>
+          </p>
           <p className="lead">
-            MYRVO<sup className="tm">®</sup> Technologies{" "}
-            <span className="say">(pronounced as <strong>MEER-voh</strong>)</span> designs
-            and builds business software, AI tools, web portals and mobile apps
+            MYRVO<sup className="tm">®</sup> Technologies designs and builds business software, AI tools, web portals and mobile apps
             that help growing businesses work smarter.
           </p>
           <div className="hero-cta">

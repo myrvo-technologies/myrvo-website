@@ -16,12 +16,10 @@ export default function Careers() {
       <section className="page-hero">
         <div className="container">
           <span className="eyebrow">Join the team</span>
-          <h1>
-            Build the future with{" "}
-            <span className="nowrap">
-              Myrvo <span className="h1-say">(pronounced as MEER-voh)</span>
-            </span>
-          </h1>
+          <h1>Build the future with Myrvo</h1>
+          <p className="pronounce">
+            MYRVO pronounced as <strong>MEER-voh</strong>
+          </p>
           <p>
             We're a small, focused studio that ships fast and treats craft
             seriously. If that sounds like home, we'd love to hear from you —

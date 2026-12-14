@@ -1422,3 +1422,12 @@ sup.tm { font-size: 0.55em; vertical-align: super; line-height: 0; margin-left: 
 .contact-follow-list a:hover {
   color: var(--brand);
 }
+
+/* Same blue pronunciation pill on every page */
+.page-hero p.pronounce,
+.hero-centered p.pronounce {
+  color: var(--brand);
+  margin: 4px auto 18px;
+}
+.page-hero p.pronounce strong,
+.hero-centered p.pronounce strong { color: var(--brand); }

@@ -772,9 +772,19 @@ main {
 }
 
 .socials {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(5, 36px);
   gap: 10px;
+}
+@media (max-width: 640px) {
+  .socials {
+    grid-template-columns: repeat(3, 34px);
+    gap: 8px;
+  }
+  .socials .social {
+    width: 34px;
+    height: 34px;
+  }
 }
 
 .social {

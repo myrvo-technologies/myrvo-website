@@ -21,7 +21,7 @@ const VALUES = [
 ];
 
 export default function About() {
-  usePageMeta("About", "About MYRVO® Technologies (pronounced MEER-voh): a focused software studio in Leamington Spa building AI, SaaS, web and mobile products.");
+  usePageMeta("About", "About MYRVO® Technologies (pronounced as MEER-voh): a focused software studio in Leamington Spa building AI, SaaS, web and mobile products.");
   return (
     <>
       <section className="page-hero">
@@ -29,7 +29,7 @@ export default function About() {
           <span className="eyebrow">About Myrvo Technologies</span>
           <h1>We turn ideas into powerful digital experiences.</h1>
           <p className="pronounce">
-            Pronounced <strong>MEER-voh</strong>
+            MYRVO pronounced as <strong>MEER-voh</strong>
           </p>
           <p>
             Founded to help businesses and startups transform ambitious ideas

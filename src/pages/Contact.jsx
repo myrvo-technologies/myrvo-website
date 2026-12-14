@@ -1,6 +1,7 @@
 import usePageMeta from "../usePageMeta.js";
 import { useState } from "react";
 import Icon from "../components/Icon.jsx";
+import SOCIALS from "../socials.js";
 
 const WEB3FORMS_ENDPOINT = "https://api.web3forms.com/submit";
 const ACCESS_KEY = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY;
@@ -134,6 +135,26 @@ export default function Contact() {
                 <p style={{ fontSize: "0.875rem", color: "var(--text-soft)", margin: 0 }}>
                   We aim to reply to every message within 24 hours, Monday to Friday.
                 </p>
+              </div>
+
+              <div className="contact-follow">
+                <h4>Follow us</h4>
+                <p>@myrvotech on every network</p>
+                <ul className="contact-follow-list">
+                  {SOCIALS.filter((s) => s.live).map((s) => (
+                    <li key={s.name}>
+                      <a
+                        href={s.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`Myrvo Technologies on ${s.name}`}
+                      >
+                        <Icon name={s.icon} size={18} />
+                        <span>{s.name}</span>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
               </div>
             </div>
 

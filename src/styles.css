@@ -1380,3 +1380,45 @@ sup.tm { font-size: 0.55em; vertical-align: super; line-height: 0; margin-left: 
   color: var(--text-soft);
   margin: -6px 0 10px;
 }
+
+/* Contact page: Follow us */
+.contact-follow {
+  margin-top: 16px;
+  padding: 20px;
+  border: 1px solid var(--border, #e5e7eb);
+  border-radius: var(--r-lg);
+}
+.contact-follow h4 {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+.contact-follow p {
+  font-size: 0.875rem;
+  color: var(--text-soft);
+  margin: 0 0 14px;
+}
+.contact-follow-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.contact-follow-list a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 9px;
+  background: var(--bg-muted);
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+.contact-follow-list a:hover {
+  color: var(--brand);
+}

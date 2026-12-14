@@ -12,10 +12,10 @@ export default function Footer() {
             <div className="footer-brand">
               <span className="nowrap">myrvo<sup className="tm">®</sup> technologies</span>
             </div>
-            <p className="footer-say">Pronounced MEER-voh</p>
+            <p className="footer-say">MYRVO pronounced as MEER-voh</p>
             <p className="footer-tagline">
-              AI + SaaS + product engineering studio for modern businesses. We
-              build digital solutions for a better tomorrow.
+              AI, SaaS and app engineering studio for growing businesses. We
+              build business software, AI tools, web portals and mobile apps.
             </p>
             <InstallApp />
           </div>

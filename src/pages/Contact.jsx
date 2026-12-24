@@ -100,7 +100,7 @@ export default function Contact() {
                   <Icon name="mail" size={20} />
                 </div>
                 <div>
-                  <h4>Email</h4>
+                  <h2 className="as-h4">Email</h2>
                   <p>info@myrvo.tech</p>
                 </div>
               </div>
@@ -110,7 +110,7 @@ export default function Contact() {
                   <Icon name="mapPin" size={20} />
                 </div>
                 <div>
-                  <h4>Registered office</h4>
+                  <h2 className="as-h4">Registered office</h2>
                   <p>
                     Chandos Business Centre,{" "}
                     <span className="nowrap">87A Warwick Street,</span>
@@ -129,16 +129,16 @@ export default function Contact() {
                   borderRadius: "var(--r-lg)",
                 }}
               >
-                <h4 style={{ fontSize: "0.9375rem", fontWeight: 600, marginBottom: "6px" }}>
+                <h2 className="as-h4" style={{ fontSize: "0.9375rem", fontWeight: 600, marginBottom: "6px" }}>
                   Response time
-                </h4>
+                </h2>
                 <p style={{ fontSize: "0.875rem", color: "var(--text-soft)", margin: 0 }}>
                   We aim to reply to every message within 24 hours, Monday to Friday.
                 </p>
               </div>
 
               <div className="contact-follow">
-                <h4>Follow us</h4>
+                <h2 className="as-h4">Follow us</h2>
                 <p>@myrvotech on every network</p>
                 <ul className="contact-follow-list">
                   {SOCIALS.filter((s) => s.live).map((s) => (

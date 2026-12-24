@@ -79,6 +79,7 @@ export default function Services() {
 
       <section className="section">
         <div className="container">
+          <h2 className="sr-only">Our services</h2>
           <div className="service-detail-grid">
             {SERVICES.map((s) => (
               <div className="service-detail" key={s.title}>

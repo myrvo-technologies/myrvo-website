@@ -21,7 +21,7 @@ export default function Footer() {
           </div>
 
           <div className="footer-col">
-            <h4>Quick Links</h4>
+            <h2 className="as-h4">Quick Links</h2>
             <ul>
               <li><Link to="/">Home</Link></li>
               <li><Link to="/about">About</Link></li>
@@ -32,14 +32,14 @@ export default function Footer() {
           </div>
 
           <div className="footer-col">
-            <h4>Our Apps</h4>
+            <h2 className="as-h4">Our Apps</h2>
             <ul>
               <li><a href="https://lifein22taps.com/">Life in 22 Taps</a></li>
             </ul>
           </div>
 
           <div className="footer-col">
-            <h4>Legal</h4>
+            <h2 className="as-h4">Legal</h2>
             <ul>
               <li><Link to="/privacy">Privacy Policy</Link></li>
               <li><Link to="/terms">Terms of Service</Link></li>
@@ -48,7 +48,7 @@ export default function Footer() {
           </div>
 
           <div className="footer-col">
-            <h4>Follow Us</h4>
+            <h2 className="as-h4">Follow Us</h2>
             <div className="socials">
               {SOCIALS.filter((s) => s.live).map((s) => (
                 <a
@@ -73,10 +73,10 @@ export default function Footer() {
         <div className="footer-bottom">
           <div>
             <div>© {new Date().getFullYear()} Myrvo Technologies Ltd. All rights reserved.</div>
-            <div style={{ marginTop: "6px", fontSize: "0.8125rem", color: "var(--text-faint)" }}>
+            <div style={{ marginTop: "6px", fontSize: "0.8125rem", color: "var(--text-soft)" }}>
               MYRVO® is a registered trade mark (UK00004341520).
             </div>
-            <div style={{ marginTop: "4px", fontSize: "0.8125rem", color: "var(--text-faint)" }}>
+            <div style={{ marginTop: "4px", fontSize: "0.8125rem", color: "var(--text-soft)" }}>
               Registered in England &amp; Wales · Company No. 17034685 · Chandos Business Centre, 87A Warwick Street, Leamington Spa, Warwickshire, CV32 4RJ
             </div>
           </div>

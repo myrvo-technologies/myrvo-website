@@ -83,6 +83,7 @@ export default function Home() {
       {/* FEATURES */}
       <section className="features">
         <div className="container">
+          <h2 className="sr-only">Why work with MYRVO Technologies</h2>
           <div className="features-grid">
             {FEATURES.map((f) => (
               <div className="feature" key={f.title}>

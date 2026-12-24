@@ -744,7 +744,8 @@ main {
   max-width: 280px;
 }
 
-.footer-col h4 {
+.footer-col h4,
+.footer-col .as-h4 {
   font-size: 0.8125rem;
   font-weight: 600;
   color: var(--text);
@@ -979,7 +980,8 @@ main {
   margin-bottom: 0;
 }
 
-.contact-item h4 {
+.contact-item h4,
+.contact-item .as-h4 {
   font-size: 0.9375rem;
   font-weight: 600;
   color: var(--text);
@@ -1388,7 +1390,8 @@ sup.tm { font-size: 0.55em; vertical-align: super; line-height: 0; margin-left: 
   border: 1px solid var(--border, #e5e7eb);
   border-radius: var(--r-lg);
 }
-.contact-follow h4 {
+.contact-follow h4,
+.contact-follow .as-h4 {
   font-size: 0.9375rem;
   font-weight: 600;
   margin-bottom: 2px;
@@ -1431,3 +1434,19 @@ sup.tm { font-size: 0.55em; vertical-align: super; line-height: 0; margin-left: 
 }
 .page-hero p.pronounce strong,
 .hero-centered p.pronounce strong { color: var(--brand); }
+
+/* Smaller headings that keep a correct heading order for screen readers */
+.as-h4 {
+  font-size: 1rem;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

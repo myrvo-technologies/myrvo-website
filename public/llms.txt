@@ -37,6 +37,44 @@ Slogan: Innovate. Build. Deliver.
 - Threads: https://www.threads.com/@myrvotech
 - Reddit: https://www.reddit.com/user/myrvotech/
 
+## Frequently asked questions
+
+### What does MYRVO Technologies do?
+
+MYRVO Technologies is a UK AI, SaaS and app engineering studio. We design and build websites, web portals, mobile apps for Android and iOS, AI chatbots and automation tools, cloud SaaS platforms and UI/UX designs for growing businesses.
+
+### How do you pronounce MYRVO?
+
+MYRVO is pronounced as MEER-voh.
+
+### Where is MYRVO Technologies based?
+
+MYRVO Technologies Ltd is a UK company registered in Leamington Spa, Warwickshire. We work with clients online, across the UK and internationally, so you can work with us wherever you are.
+
+### How much does a website or mobile app cost?
+
+The cost depends on what you need: the number of pages or screens, features such as sign-in, payments or AI, and any integrations. Tell us about your project and we will give you a clear quote before any work starts.
+
+### How long does it take to build a website or app?
+
+It depends on the size of the project. A simple business website is much quicker than a full app or SaaS platform. We agree a timeline with you before we start, so you know when to expect each stage.
+
+### Do you build apps for both Android and iOS?
+
+Yes. We build cross-platform apps with React Native, so one app works on both Android and iOS, and we can publish it to Google Play and the App Store for you.
+
+### Can you add AI to my existing website or software?
+
+Yes. We can add AI chatbots, connect your systems to large language models, and automate repetitive tasks such as answering common questions, sorting emails or creating reports.
+
+### Which should I choose: a website, a web portal or an app?
+
+A website tells people about your business and helps them contact you. A web portal lets customers, members or staff sign in to use services or manage information. A mobile app suits something people use often on their phone. If you are not sure, we will help you choose.
+
+### How do I start a project with MYRVO Technologies?
+
+Send us a message through the Contact page with a short description of your idea. We usually respond within a day to arrange a call and talk through what you need.
+
 ## Legal
 
 - [Privacy policy](https://myrvo.tech/privacy)

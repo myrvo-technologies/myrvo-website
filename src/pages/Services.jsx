@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import usePageMeta from "../usePageMeta.js";
 import { Link } from "react-router-dom";
 import Icon from "../components/Icon.jsx";
@@ -53,6 +54,67 @@ const SERVICES = [
   },
 ];
 
+
+// Questions people ask Google and AI assistants. Shown on the page and
+// added as FAQPage structured data, so the answers can appear in search.
+const FAQS = [
+  {
+    q: "What does MYRVO Technologies do?",
+    a: "MYRVO Technologies is a UK AI, SaaS and app engineering studio. We design and build websites, web portals, mobile apps for Android and iOS, AI chatbots and automation tools, cloud SaaS platforms and UI/UX designs for growing businesses.",
+  },
+  {
+    q: "How do you pronounce MYRVO?",
+    a: "MYRVO is pronounced as MEER-voh.",
+  },
+  {
+    q: "Where is MYRVO Technologies based?",
+    a: "MYRVO Technologies Ltd is a UK company registered in Leamington Spa, Warwickshire. We work with clients online, across the UK and internationally, so you can work with us wherever you are.",
+  },
+  {
+    q: "How much does a website or mobile app cost?",
+    a: "The cost depends on what you need: the number of pages or screens, features such as sign-in, payments or AI, and any integrations. Tell us about your project and we will give you a clear quote before any work starts.",
+  },
+  {
+    q: "How long does it take to build a website or app?",
+    a: "It depends on the size of the project. A simple business website is much quicker than a full app or SaaS platform. We agree a timeline with you before we start, so you know when to expect each stage.",
+  },
+  {
+    q: "Do you build apps for both Android and iOS?",
+    a: "Yes. We build cross-platform apps with React Native, so one app works on both Android and iOS, and we can publish it to Google Play and the App Store for you.",
+  },
+  {
+    q: "Can you add AI to my existing website or software?",
+    a: "Yes. We can add AI chatbots, connect your systems to large language models, and automate repetitive tasks such as answering common questions, sorting emails or creating reports.",
+  },
+  {
+    q: "Which should I choose: a website, a web portal or an app?",
+    a: "A website tells people about your business and helps them contact you. A web portal lets customers, members or staff sign in to use services or manage information. A mobile app suits something people use often on their phone. If you are not sure, we will help you choose.",
+  },
+  {
+    q: "How do I start a project with MYRVO Technologies?",
+    a: "Send us a message through the Contact page with a short description of your idea. We usually respond within a day to arrange a call and talk through what you need.",
+  },
+];
+
+function useFaqSchema(faqs) {
+  useEffect(() => {
+    const tag = document.createElement("script");
+    tag.type = "application/ld+json";
+    tag.id = "faq-schema";
+    tag.text = JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: faqs.map((f) => ({
+        "@type": "Question",
+        name: f.q,
+        acceptedAnswer: { "@type": "Answer", text: f.a },
+      })),
+    });
+    document.head.appendChild(tag);
+    return () => tag.remove();
+  }, [faqs]);
+}
+
 // Some icons in the array above use names not yet in our Icon set ("brain")
 // We'll fall back to existing icons. Map non-existent ones to safe alternatives:
 const ICON_FALLBACK = { brain: "robot" };
@@ -62,6 +124,7 @@ function safeIcon(name) {
 }
 
 export default function Services() {
+  useFaqSchema(FAQS);
   usePageMeta("Services", "Web development, web portals, mobile apps, AI systems, SaaS platforms, UI/UX design, automation and interactive apps from MYRVO® Technologies.");
   return (
     <>
@@ -97,6 +160,26 @@ export default function Services() {
                   ))}
                 </ul>
               </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section section-muted faq-section" aria-labelledby="faq-title">
+        <div className="container">
+          <div className="section-head">
+            <span className="eyebrow">FAQ</span>
+            <h2 id="faq-title">Frequently asked questions</h2>
+          </div>
+          <div className="faq-list">
+            {FAQS.map((f) => (
+              <details className="faq-item" key={f.q}>
+                <summary>
+                  <h3 className="as-faq-q">{f.q}</h3>
+                  <span className="faq-icon" aria-hidden="true">+</span>
+                </summary>
+                <p>{f.a}</p>
+              </details>
             ))}
           </div>
         </div>

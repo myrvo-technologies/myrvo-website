@@ -40,7 +40,7 @@ export default function InstallApp({ className = "btn btn-outline install-app-bt
 
   return (
     <button type="button" className={className} onClick={install}>
-      <img src="/logo-badge.png" alt="" width="18" height="18" />
+      <img src="/logo-badge.png" alt="MYRVO app icon" width="18" height="18" />
       Install our app
     </button>
   );

@@ -16,6 +16,7 @@ Slogan: Innovate. Build. Deliver.
 - [Home](https://myrvo.tech/): overview of the studio and what we do
 - [Services](https://myrvo.tech/services): web development, web portals and platforms, mobile app development, AI systems, cloud SaaS, UI/UX design, automation tools, and interactive and entertainment apps
 - [About](https://myrvo.tech/about): who we are and our values
+- [Our Products](https://myrvo.tech/products): apps built and published by Myrvo, including Life in 22 Taps
 - [Careers](https://myrvo.tech/careers): working with Myrvo
 - [Contact](https://myrvo.tech/contact): how to start a project
 

@@ -58,6 +58,20 @@
         ]
       }
     </script>
+    <!-- Myrvo's own app. Same @id as on lifein22taps.com, so search engines join the two up. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "MobileApplication",
+        "@id": "https://lifein22taps.com/#app",
+        "name": "Life in 22 Taps",
+        "url": "https://lifein22taps.com/",
+        "operatingSystem": "Android 8.0 or later",
+        "applicationCategory": "UtilitiesApplication",
+        "installUrl": "https://play.google.com/store/apps/details?id=com.lifetaps.app",
+        "publisher": { "@type": "Organization", "name": "Myrvo Technologies Ltd", "url": "https://myrvo.tech/" }
+      }
+    </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -68,6 +82,16 @@
   </head>
   <body>
     <div id="root"></div>
+    <!-- Shown only where scripts don't run (some search and AI crawlers read this instead of the app). -->
+    <noscript>
+      <h1>MYRVO&reg; Technologies (pronounced MEER-voh)</h1>
+      <p>Myrvo Technologies Ltd designs and builds business software, AI tools, web portals and mobile apps
+      for growing businesses. Based in Leamington Spa, UK. Company No. 17034685.</p>
+      <p>Our own app: <a href="https://lifein22taps.com/">Life in 22 Taps</a>, an Android app that sorts every
+      app on a phone into 22 areas of ordinary life on one screen.</p>
+      <p><a href="/services">Services</a> · <a href="/about">About</a> · <a href="/contact">Contact</a> ·
+      <a href="mailto:info@myrvo.tech">info@myrvo.tech</a></p>
+    </noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

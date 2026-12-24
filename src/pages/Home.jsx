@@ -114,6 +114,23 @@ export default function Home() {
         </div>
       </section>
 
+      {/* OUR OWN APP */}
+      <section className="about-preview">
+        <div className="container about-centered">
+          <span className="eyebrow">Our own app</span>
+          <h2>Life in 22 Taps</h2>
+          <p>
+            Our own Android app sorts every app on a phone into 22 areas of
+            ordinary life, such as Money, Transport and Health, on one screen.
+            It is made for setting up a parent's phone in a few minutes, and it
+            has no internet access, no account and no tracking.
+          </p>
+          <a href="https://lifein22taps.com/" className="btn btn-primary">
+            Visit lifein22taps.com
+          </a>
+        </div>
+      </section>
+
       {/* SERVICES */}
       <section className="services">
         <div className="container">

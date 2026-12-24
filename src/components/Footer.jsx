@@ -32,6 +32,13 @@ export default function Footer() {
           </div>
 
           <div className="footer-col">
+            <h4>Our Apps</h4>
+            <ul>
+              <li><a href="https://lifein22taps.com/">Life in 22 Taps</a></li>
+            </ul>
+          </div>
+
+          <div className="footer-col">
             <h4>Legal</h4>
             <ul>
               <li><Link to="/privacy">Privacy Policy</Link></li>

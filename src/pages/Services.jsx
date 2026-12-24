@@ -1,4 +1,3 @@
-import { useEffect } from "react";
 import usePageMeta from "../usePageMeta.js";
 import { Link } from "react-router-dom";
 import Icon from "../components/Icon.jsx";
@@ -96,24 +95,15 @@ const FAQS = [
   },
 ];
 
-function useFaqSchema(faqs) {
-  useEffect(() => {
-    const tag = document.createElement("script");
-    tag.type = "application/ld+json";
-    tag.id = "faq-schema";
-    tag.text = JSON.stringify({
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: faqs.map((f) => ({
-        "@type": "Question",
-        name: f.q,
-        acceptedAnswer: { "@type": "Answer", text: f.a },
-      })),
-    });
-    document.head.appendChild(tag);
-    return () => tag.remove();
-  }, [faqs]);
-}
+const FAQ_SCHEMA = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: FAQS.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: { "@type": "Answer", text: f.a },
+  })),
+});
 
 // Some icons in the array above use names not yet in our Icon set ("brain")
 // We'll fall back to existing icons. Map non-existent ones to safe alternatives:
@@ -124,7 +114,6 @@ function safeIcon(name) {
 }
 
 export default function Services() {
-  useFaqSchema(FAQS);
   usePageMeta("Services", "Web development, web portals, mobile apps, AI systems, SaaS platforms, UI/UX design, automation and interactive apps from MYRVO® Technologies.");
   return (
     <>
@@ -171,6 +160,10 @@ export default function Services() {
             <span className="eyebrow">FAQ</span>
             <h2 id="faq-title">Frequently asked questions</h2>
           </div>
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: FAQ_SCHEMA }}
+          />
           <div className="faq-list">
             {FAQS.map((f) => (
               <details className="faq-item" key={f.q}>

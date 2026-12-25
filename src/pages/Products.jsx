@@ -10,10 +10,18 @@ const LIFE_FEATURES = [
   "One small payment, no subscription, shareable through Google Play Family Library",
 ];
 
+const FINDRESTO_FEATURES = [
+  "Every place to eat nearby, from open data, with distance, opening hours and directions",
+  "Official food hygiene ratings, with Google and Tripadvisor ratings side by side",
+  "Vegetarian, vegan, halal and kosher filters, plus allergen checks that owners confirm",
+  "Reviews count only after a receipt, order or staff scan is verified",
+  "One loyalty card that works in every FindResto restaurant",
+];
+
 export default function Products() {
   usePageMeta(
     "Our Products",
-    "Apps built and published by MYRVO® Technologies, including Life in 22 Taps for Android."
+    "Apps built and published by MYRVO® Technologies, including Life in 22 Taps and FindResto™ for Android."
   );
   return (
     <>
@@ -60,6 +68,43 @@ export default function Products() {
               </a>
               <a
                 href="https://play.google.com/store/apps/details?id=com.lifetaps.app"
+                className="btn btn-outline"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Get it on Google Play
+              </a>
+            </div>
+          </div>
+
+          <div className="service-detail product-card">
+            <div className="icon-tile">
+              <Icon name="mapPin" size={24} />
+            </div>
+            <span className="eyebrow">Our own app · Android</span>
+            <h2 className="as-h3">FindResto™</h2>
+            <p>
+              Find somewhere good to eat, and know you can trust it. FindResto
+              shows every restaurant, café, pub and takeaway near you with the
+              official hygiene rating, diet filters and honest reviews from
+              diners who proved they ate there.
+            </p>
+            <ul>
+              {FINDRESTO_FEATURES.map((f) => (
+                <li key={f}>{f}</li>
+              ))}
+            </ul>
+            <div className="product-actions">
+              <a
+                href="https://findresto.app/"
+                className="btn btn-primary"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Visit findresto.app
+              </a>
+              <a
+                href="https://play.google.com/store/apps/details?id=com.myrvo.findresto"
                 className="btn btn-outline"
                 target="_blank"
                 rel="noopener noreferrer"

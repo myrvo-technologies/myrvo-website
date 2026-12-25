@@ -1496,3 +1496,5 @@ sup.tm { font-size: 0.55em; vertical-align: super; line-height: 0; margin-left: 
 .faq-icon { font-size: 1.5rem; line-height: 1; color: var(--brand); transition: transform 0.2s ease; flex-shrink: 0; }
 .faq-item[open] .faq-icon { transform: rotate(45deg); }
 .faq-item p { margin: 0; padding: 0 22px 20px; color: var(--text-muted); line-height: 1.65; }
+
+.product-card + .product-card { margin-top: 24px; }

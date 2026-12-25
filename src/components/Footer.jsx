@@ -36,6 +36,7 @@ export default function Footer() {
             <h2 className="as-h4">Our Apps</h2>
             <ul>
               <li><a href="https://lifein22taps.com/">Life in 22 Taps</a></li>
+              <li><a href="https://findresto.app/">FindResto</a></li>
             </ul>
           </div>
 

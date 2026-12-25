@@ -16,13 +16,14 @@ Slogan: Innovate. Build. Deliver.
 - [Home](https://myrvo.tech/): overview of the studio and what we do
 - [Services](https://myrvo.tech/services): web development, web portals and platforms, mobile app development, AI systems, cloud SaaS, UI/UX design, automation tools, and interactive and entertainment apps
 - [About](https://myrvo.tech/about): who we are and our values
-- [Our Products](https://myrvo.tech/products): apps built and published by Myrvo, including Life in 22 Taps
+- [Our Products](https://myrvo.tech/products): apps built and published by Myrvo, including Life in 22 Taps and FindResto
 - [Careers](https://myrvo.tech/careers): working with Myrvo
 - [Contact](https://myrvo.tech/contact): how to start a project
 
 ## Our apps
 
 - [Life in 22 Taps](https://lifein22taps.com/): an Android app that sorts every app on your phone into 22 everyday tiles, with no internet access, no account and no tracking
+- [FindResto](https://findresto.app/): an Android app that shows every place to eat nearby with official food hygiene ratings, diet filters, verified-diner reviews and one loyalty card for every FindResto restaurant
 - FindResto: restaurant and dish comparison app
 - Mhare AI
 

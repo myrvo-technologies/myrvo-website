@@ -1498,3 +1498,25 @@ sup.tm { font-size: 0.55em; vertical-align: super; line-height: 0; margin-left: 
 .faq-item p { margin: 0; padding: 0 22px 20px; color: var(--text-muted); line-height: 1.65; }
 
 .product-card + .product-card { margin-top: 24px; }
+
+/* ---------- Product picture strip (Our Products) ---------- */
+.product-gallery {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  margin: 20px -4px 0;
+  padding: 4px 4px 12px;
+  -webkit-overflow-scrolling: touch;
+}
+.product-gallery:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; border-radius: var(--r-md); }
+.product-gallery img {
+  flex: 0 0 auto;
+  width: min(380px, 82%);
+  height: auto;
+  aspect-ratio: 800 / 420;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  scroll-snap-align: start;
+  background: var(--bg-muted);
+}

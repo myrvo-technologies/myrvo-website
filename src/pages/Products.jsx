@@ -1,14 +1,13 @@
 import usePageMeta from "../usePageMeta.js";
 import { Link } from "react-router-dom";
-import Icon from "../components/Icon.jsx";
 
 // Our own apps. Each one has a card and a strip of pictures underneath.
-// Pictures live in public/app-images/<folder>/ as 800 × 420 WebP files.
+// Pictures live in public/app-images/<folder>/ as 800 × 420 WebP files,
+// with the app icon as icon.webp. Names match the Google Play listings.
 const APPS = [
   {
-    name: "Mhare AI™",
+    name: "Mhare AI: Shop Helper",
     folder: "mhare-ai",
-    icon: "robot",
     eyebrow: "Our own app · Android, iPhone and web",
     intro:
       "An AI helper for small shops and businesses in India and the UK. Mhare (said \"mhaa-ray\", meaning \"our\") writes customer replies, festival offers, posters, bills and price lists, so owners spend less time typing and more time selling.",
@@ -33,9 +32,8 @@ const APPS = [
     ],
   },
   {
-    name: "Life in 22 Taps",
+    name: "Life in 22 Taps: App Organiser",
     folder: "life-in-22-taps",
-    icon: "mobile",
     eyebrow: "Our own app · Android",
     intro:
       "Every app on your phone, sorted by what you need it for. Life in 22 Taps is made for people who can't remember app names, and for families setting up a phone for a parent.",
@@ -60,9 +58,8 @@ const APPS = [
     ],
   },
   {
-    name: "FindResto™",
+    name: "FindResto™: Food Hygiene",
     folder: "findresto",
-    icon: "mapPin",
     eyebrow: "Our own app · Android",
     intro:
       "Find somewhere good to eat, and know you can trust it. FindResto shows every restaurant, café, pub and takeaway near you with the official hygiene rating, diet filters and honest reviews from diners who proved they ate there.",
@@ -89,7 +86,7 @@ const APPS = [
 export default function Products() {
   usePageMeta(
     "Our Products",
-    "Apps built and published by MYRVO® Technologies: Mhare AI™, Life in 22 Taps and FindResto™."
+    "Apps built and published by MYRVO® Technologies: Mhare AI: Shop Helper, Life in 22 Taps: App Organiser and FindResto™: Food Hygiene."
   );
   return (
     <>
@@ -111,9 +108,13 @@ export default function Products() {
         <div className="container" style={{ maxWidth: "860px" }}>
           {APPS.map((app) => (
             <div className="service-detail product-card" key={app.folder}>
-              <div className="icon-tile">
-                <Icon name={app.icon} size={24} />
-              </div>
+              <img
+                className="product-icon"
+                src={`/app-images/${app.folder}/icon.webp`}
+                alt={`${app.name} app icon`}
+                width="64"
+                height="64"
+              />
               <span className="eyebrow">{app.eyebrow}</span>
               <h2 className="as-h3">{app.name}</h2>
               <p>{app.intro}</p>

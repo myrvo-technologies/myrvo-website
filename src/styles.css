@@ -1520,3 +1520,12 @@ sup.tm { font-size: 0.55em; vertical-align: super; line-height: 0; margin-left: 
   scroll-snap-align: start;
   background: var(--bg-muted);
 }
+
+.product-icon {
+  display: block;
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  margin-bottom: 18px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.12);
+}

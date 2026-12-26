@@ -2,6 +2,7 @@ import usePageMeta from "../usePageMeta.js";
 import { useState } from "react";
 import Icon from "../components/Icon.jsx";
 import SOCIALS from "../socials.js";
+import REVIEW_SITES from "../reviews.js";
 
 const WEB3FORMS_ENDPOINT = "https://api.web3forms.com/submit";
 const ACCESS_KEY = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY;
@@ -151,6 +152,25 @@ export default function Contact() {
                       >
                         <Icon name={s.icon} size={18} />
                         <span>{s.name}</span>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div className="contact-follow">
+                <h2 className="as-h4">Worked with us?</h2>
+                <p>We'd be grateful for an honest review.</p>
+                <ul className="contact-follow-list">
+                  {REVIEW_SITES.map((r) => (
+                    <li key={r.name}>
+                      <a
+                        href={r.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`Review Myrvo Technologies on ${r.name}`}
+                      >
+                        <Icon name="star" size={18} />
+                        <span>{r.name}</span>
                       </a>
                     </li>
                   ))}

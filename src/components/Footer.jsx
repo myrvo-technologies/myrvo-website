@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import Icon from "./Icon.jsx";
 import InstallApp from "./InstallApp.jsx";
 import SOCIALS from "../socials.js";
+import REVIEW_SITES from "../reviews.js";
 
 export default function Footer() {
   return (
@@ -70,6 +71,17 @@ export default function Footer() {
                 <Icon name="mail" size={18} />
               </a>
             </div>
+            <p className="footer-reviews">
+              Review us on{" "}
+              {REVIEW_SITES.map((r, i) => (
+                <span key={r.name}>
+                  {i > 0 && " · "}
+                  <a href={r.url} target="_blank" rel="noopener noreferrer">
+                    {r.name}
+                  </a>
+                </span>
+              ))}
+            </p>
           </div>
         </div>
 

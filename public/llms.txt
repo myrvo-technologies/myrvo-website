@@ -32,7 +32,7 @@ Slogan: Innovate. Build. Deliver.
 
 - [Life in 22 Taps](https://lifein22taps.com/): an Android app that sorts every app on your phone into 22 everyday tiles, with no internet access, no account and no tracking
 - [Mhare AI](https://mhareai.com/): an AI helper for small shops and businesses in India and the UK that writes WhatsApp replies, festival offers, posters, bills, UPI payment QRs and price lists in 12 languages (Android on Google Play, and on iPhone and computers at mhareai.com)
-- [FindResto](https://findresto.app/): an Android app that shows every place to eat nearby with official food hygiene ratings, diet filters, verified-diner reviews and one loyalty card for every FindResto restaurant
+- [FindResto](https://findresto.app/): an Android app that shows every place to eat nearby with official food hygiene ratings, diet filters, verified-diner reviews and one loyalty card for participating restaurants
 - FindResto: restaurant and dish comparison app
 - Mhare AI
 

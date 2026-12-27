@@ -68,7 +68,7 @@ const APPS = [
       "Official food hygiene ratings, with Google and Tripadvisor ratings side by side",
       "Vegetarian, vegan, halal and kosher filters, plus allergen checks that owners confirm",
       "Reviews count only after a receipt, order or staff scan is verified",
-      "One loyalty card that works in every FindResto restaurant",
+      "One loyalty card that works at participating FindResto restaurants",
     ],
     site: { href: "https://findresto.app/", label: "Visit findresto.app" },
     play: "https://play.google.com/store/apps/details?id=com.myrvo.findresto",

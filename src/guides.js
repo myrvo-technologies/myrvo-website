@@ -82,7 +82,9 @@ const GUIDES = [
       },
     ],
     sources: [
-      { label: "Clutch: App development cost breakdown for small businesses", url: "https://clutch.co/resources/app-development-cost-breakdown" },
+      { label: "Dotsquares: App development cost in London", url: "https://www.dotsquares.com/press-and-events/tech/app-development-cost-london" },
+      { label: "Softomate Solutions: Mobile app development cost UK", url: "https://www.softomatesolutions.com/blog/mobile-app-development-cost-uk/" },
+      { label: "Clutch: App development cost breakdown for small businesses (US survey, for comparison)", url: "https://clutch.co/resources/app-development-cost-breakdown" },
       { label: "Google Play Console Help", url: "https://support.google.com/googleplay/android-developer/" },
     ],
   },

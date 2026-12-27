@@ -24,12 +24,26 @@ const BUDGETS = [
   "Not sure yet",
 ];
 const TIMELINES = ["As soon as possible", "Within 1 to 3 months", "In 3 to 6 months", "Flexible"];
+const SIZES = ["Just me", "2 to 10 people", "11 to 50 people", "51 to 250 people", "More than 250 people"];
+const COUNTRIES = ["United Kingdom", "India", "United States", "United Arab Emirates", "Ireland", "Other"];
+
+// Personal email providers: when someone uses one of these, company details are required.
+const FREE_DOMAINS = new Set([
+  "gmail.com", "googlemail.com", "outlook.com", "hotmail.com", "hotmail.co.uk", "live.com", "live.co.uk",
+  "msn.com", "yahoo.com", "yahoo.co.uk", "yahoo.co.in", "ymail.com", "icloud.com", "me.com", "mac.com",
+  "aol.com", "proton.me", "protonmail.com", "gmx.com", "gmx.co.uk", "mail.com", "zoho.com", "rediffmail.com",
+]);
+const isPersonalEmail = (email) => FREE_DOMAINS.has((email.split("@")[1] || "").trim().toLowerCase());
 
 export default function ProjectBrief({ user }) {
   const blank = {
     name: user?.displayName || "",
     email: user?.email || "",
     company: "",
+    role: "",
+    size: "",
+    country: "",
+    personal: false,
     phone: "",
     needs: [],
     stage: "",
@@ -48,6 +62,7 @@ export default function ProjectBrief({ user }) {
     setForm({ ...form, [k]: e.target.value });
     setErrors({ ...errors, [k]: "" });
   };
+  const personalEmail = isPersonalEmail(form.email);
   const toggleNeed = (n) => {
     const needs = form.needs.includes(n) ? form.needs.filter((x) => x !== n) : [...form.needs, n];
     setForm({ ...form, needs });
@@ -64,6 +79,11 @@ export default function ProjectBrief({ user }) {
     if (!form.budget) next.budget = "Choose a budget range, or Not sure yet";
     if (!form.timeline) next.timeline = "Choose a timeline";
     if (form.details.trim().length < 30) next.details = "Tell us a little more (at least 30 characters)";
+    if (!form.country) next.country = "Choose your country";
+    if (personalEmail) {
+      if (!form.personal && !form.company.trim()) next.company = "Add your company name, or tick personal project";
+      if (form.phone.replace(/[^0-9]/g, "").length < 7) next.phone = "Add a phone number so we can confirm the details";
+    }
     if (Object.keys(next).length) {
       setErrors(next);
       return;
@@ -79,8 +99,11 @@ export default function ProjectBrief({ user }) {
       payload.set("needs", form.needs.join(", "));
       payload.append("access_key", ACCESS_KEY);
       payload.append("from_name", "MYRVO Website Project Brief");
-      payload.append("subject", `Project brief from ${form.name} (${form.needs.join(", ")})`);
+      payload.append("subject", `Project brief from ${form.name}${form.personal ? "" : form.company ? ", " + form.company : ""} (${form.needs.join(", ")})`);
       payload.append("account", `Signed in as ${user?.email || "unknown"}`);
+      payload.append("email_type", personalEmail ? "Personal email (company details required)" : "Business email");
+      payload.set("personal_project", form.personal ? "Yes, personal project" : "No");
+      if (form.personal) payload.set("company", "Personal project");
       const res = await fetch(WEB3FORMS_ENDPOINT, { method: "POST", body: payload });
       const data = await res.json();
       if (data.success) {
@@ -195,30 +218,68 @@ export default function ProjectBrief({ user }) {
         </div>
 
         <div className="form-group">
-          <label htmlFor="pb-link">Current website or app (optional)</label>
+          <label htmlFor="pb-link">Company website or current app (optional)</label>
           <input id="pb-link" name="link" type="url" className="input" placeholder="https://" value={form.link} onChange={set("link")} disabled={submitting} />
         </div>
 
-        <div className="brief-grid">
-          <div className="form-group">
-            <label htmlFor="pb-name">Your name</label>
-            <input id="pb-name" name="name" type="text" className="input" value={form.name} onChange={set("name")} disabled={submitting} autoComplete="name" />
-            {errors.name && <div className="form-error">{errors.name}</div>}
+        <fieldset className="brief-fieldset brief-about" disabled={submitting}>
+          <legend>About you and your company</legend>
+          {personalEmail && (
+            <p className="brief-hint">
+              You're using a personal email address, so please add your company details and a phone number.
+              It helps us confirm who we're talking to.
+            </p>
+          )}
+          <div className="brief-grid">
+            <div className="form-group">
+              <label htmlFor="pb-name">Your name</label>
+              <input id="pb-name" name="name" type="text" className="input" value={form.name} onChange={set("name")} autoComplete="name" />
+              {errors.name && <div className="form-error">{errors.name}</div>}
+            </div>
+            <div className="form-group">
+              <label htmlFor="pb-email">Email for our reply</label>
+              <input id="pb-email" name="email" type="email" className="input" value={form.email} onChange={set("email")} autoComplete="email" />
+              {errors.email && <div className="form-error">{errors.email}</div>}
+            </div>
+            <div className="form-group">
+              <label htmlFor="pb-role">Your role (optional)</label>
+              <input id="pb-role" name="role" type="text" className="input" placeholder="e.g. Owner, Marketing manager" value={form.role} onChange={set("role")} autoComplete="organization-title" />
+            </div>
+            <div className="form-group">
+              <label htmlFor="pb-phone">Phone{personalEmail ? "" : " (optional)"}</label>
+              <input id="pb-phone" name="phone" type="tel" className="input" placeholder="+44 or +91 …" value={form.phone} onChange={set("phone")} autoComplete="tel" />
+              {errors.phone && <div className="form-error">{errors.phone}</div>}
+            </div>
+            <div className="form-group">
+              <label htmlFor="pb-company">Company name{personalEmail ? "" : " (optional)"}</label>
+              <input id="pb-company" name="company" type="text" className="input" value={form.personal ? "" : form.company} onChange={set("company")} disabled={form.personal} autoComplete="organization" />
+              {errors.company && <div className="form-error">{errors.company}</div>}
+            </div>
+            <div className="form-group">
+              <label htmlFor="pb-size">Company size (optional)</label>
+              <select id="pb-size" name="size" className="select" value={form.size} onChange={set("size")}>
+                <option value="">Choose one</option>
+                {SIZES.map((x) => <option key={x}>{x}</option>)}
+              </select>
+            </div>
+            <div className="form-group">
+              <label htmlFor="pb-country">Country</label>
+              <select id="pb-country" name="country" className="select" value={form.country} onChange={set("country")}>
+                <option value="">Choose one</option>
+                {COUNTRIES.map((x) => <option key={x}>{x}</option>)}
+              </select>
+              {errors.country && <div className="form-error">{errors.country}</div>}
+            </div>
           </div>
-          <div className="form-group">
-            <label htmlFor="pb-email">Email for our reply</label>
-            <input id="pb-email" name="email" type="email" className="input" value={form.email} onChange={set("email")} disabled={submitting} autoComplete="email" />
-            {errors.email && <div className="form-error">{errors.email}</div>}
-          </div>
-          <div className="form-group">
-            <label htmlFor="pb-company">Company (optional)</label>
-            <input id="pb-company" name="company" type="text" className="input" value={form.company} onChange={set("company")} disabled={submitting} autoComplete="organization" />
-          </div>
-          <div className="form-group">
-            <label htmlFor="pb-phone">Phone (optional)</label>
-            <input id="pb-phone" name="phone" type="tel" className="input" value={form.phone} onChange={set("phone")} disabled={submitting} autoComplete="tel" />
-          </div>
-        </div>
+          <label className="brief-check">
+            <input
+              type="checkbox"
+              checked={form.personal}
+              onChange={(e) => { setForm({ ...form, personal: e.target.checked }); setErrors({ ...errors, company: "" }); }}
+            />
+            This is a personal project, not for a company
+          </label>
+        </fieldset>
 
         <button type="submit" className="btn btn-primary btn-lg" disabled={submitting}>
           {submitting ? "Sending…" : "Send project brief"}

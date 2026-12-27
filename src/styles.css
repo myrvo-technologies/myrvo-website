@@ -1877,3 +1877,7 @@ body:has(.mobile-menu.open) .mobile-cta { display: none; }
 .account-more { margin-top: 48px; }
 @media (max-width: 520px) { .brief-card { padding: 20px; } }
 .account-more + .guide-grid { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.brief-about { margin-top: 8px; padding-top: 20px; border-top: 1px solid var(--border); }
+.brief-hint { margin: 0 0 14px; padding: 10px 14px; border-radius: var(--r-md, 10px); background: var(--bg-muted); font-size: .9375rem; color: var(--text-muted); }
+.brief-check { display: flex; align-items: center; gap: 10px; font-size: .9375rem; cursor: pointer; margin: 2px 0 4px; }
+.brief-check input { width: 18px; height: 18px; accent-color: var(--brand); }

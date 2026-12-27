@@ -47,7 +47,7 @@ function schemaFor(g) {
 export default function Guide() {
   const { slug } = useParams();
   const g = GUIDES.find((x) => x.slug === slug);
-  usePageMeta(g ? g.title : "Guide not found", g ? g.description : undefined);
+  usePageMeta(g ? g.seoTitle || g.title : "Guide not found", g ? g.metaDescription || g.description : undefined);
   if (!g) return <NotFound />;
   const others = GUIDES.filter((x) => x.slug !== g.slug);
 

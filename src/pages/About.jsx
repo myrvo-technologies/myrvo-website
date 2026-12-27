@@ -28,7 +28,7 @@ const FACTS = [
 ];
 
 export default function About() {
-  usePageMeta("About", "About MYRVO® Technologies (pronounced as MEER-voh): a UK software studio in Leamington Spa, founded in 2026 by Hitesh Biyani, building AI, web and mobile products.");
+  usePageMeta("About", "MYRVO® Technologies (MYRVO pronounced as MEER-voh) is a Leamington Spa software studio founded in 2026 by Hitesh Biyani, building AI, web and mobile products.");
   return (
     <>
       <section className="page-hero">

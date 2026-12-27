@@ -2,6 +2,9 @@
 // with Article and FAQ schema. Add new guides at the top of the list, then
 // add the slug to scripts/prerender.mjs, public/sitemap.xml and public/llms.txt.
 // Keep facts checkable: link official sources in `sources`.
+// Optional seoTitle (tab title, max about 48 characters) and metaDescription
+// (max 160 characters) keep Bing's length checks happy when the headline or
+// description is longer.
 
 const GUIDES = [
   {
@@ -10,6 +13,8 @@ const GUIDES = [
     short: "App cost in the UK",
     description:
       "Typical UK price ranges for a simple, mid-range and complex app, what drives the cost, the running costs people forget, and how to spend less without cutting corners.",
+    metaDescription:
+      "UK app costs in 2027: typical prices for simple, mid-range and complex apps, what drives the cost, the running costs and how to spend less.",
     date: "2026-12-26",
     readMins: 6,
     intro:
@@ -85,6 +90,7 @@ const GUIDES = [
     slug: "website-or-app-small-business",
     title: "Website or app: which does a small business need?",
     short: "Website or app?",
+    seoTitle: "Website or app for a small business?",
     description:
       "A plain guide to choosing between a website, an installable web app and a store app for a small business, with simple questions to decide.",
     date: "2026-12-26",
@@ -149,6 +155,8 @@ const GUIDES = [
     short: "Publishing on Google Play",
     description:
       "The steps to publish an Android app on Google Play, the 12-tester rule for new personal accounts, what the store listing needs, and lessons from publishing three apps.",
+    metaDescription:
+      "How to publish an app on Google Play: account types, the 12-tester rule for personal accounts, the store listing checklist and lessons from 3 apps.",
     date: "2026-12-26",
     readMins: 6,
     intro:
@@ -215,6 +223,7 @@ const GUIDES = [
     slug: "ai-customer-data-uk-gdpr",
     title: "Using AI safely with customer data: a UK small business guide",
     short: "AI and customer data",
+    seoTitle: "Using AI safely with customer data (UK GDPR)",
     description:
       "Practical rules for small UK businesses using ChatGPT, Gemini and other AI tools with customer information, in line with UK GDPR and ICO guidance.",
     date: "2026-12-26",

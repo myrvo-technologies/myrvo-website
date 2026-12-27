@@ -1778,6 +1778,7 @@ sup.tm { font-size: 0.55em; vertical-align: super; line-height: 0; margin-left: 
     z-index: 40;
     padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
     background: rgba(255, 255, 255, 0.92);
+    -webkit-backdrop-filter: blur(10px);
     backdrop-filter: blur(10px);
     border-top: 1px solid var(--border);
   }
@@ -1843,3 +1844,6 @@ sup.tm { font-size: 0.55em; vertical-align: super; line-height: 0; margin-left: 
   .footer-grid { grid-template-columns: repeat(4, 1fr); }
   .footer-grid > :first-child { grid-column: 1 / -1; }
 }
+
+/* Hide the phone "Start a Project" bar while the menu is open (the menu has its own button) */
+body:has(.mobile-menu.open) .mobile-cta { display: none; }

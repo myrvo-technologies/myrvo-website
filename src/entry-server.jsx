@@ -2,7 +2,7 @@
 // ready-made HTML, so search engines and AI crawlers can read it without
 // running JavaScript. Visitors still get the normal React app.
 import { renderToString } from "react-dom/server";
-import { StaticRouter } from "react-router-dom/server";
+import { StaticRouter } from "react-router-dom";
 import App from "./App.jsx";
 
 export function render(url) {

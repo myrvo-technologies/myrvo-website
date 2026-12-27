@@ -1825,3 +1825,21 @@ sup.tm { font-size: 0.55em; vertical-align: super; line-height: 0; margin-left: 
 .about-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .about-facts strong { font-size: clamp(1.125rem, 5vw, 1.5rem); overflow-wrap: anywhere; }
 @media (max-width: 380px) { .about-facts li { padding: 14px; } }
+
+/* FAQ page and guides use the full content width, lined up with the header */
+.faq-page,
+.guide-doc { max-width: var(--container); }
+.faq-page .faq-list,
+.guide-doc .faq-list { max-width: none; }
+.page-hero p.guide-byline { max-width: none; }
+.guide-crumbs + h1 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.15; }
+
+/* Every page uses the same content width as the header */
+.legal-doc { max-width: var(--container); }
+.page-hero p { max-width: 900px; }
+
+/* Footer on tablets: brand on its own row, then four columns */
+@media (min-width: 721px) and (max-width: 1100px) {
+  .footer-grid { grid-template-columns: repeat(4, 1fr); }
+  .footer-grid > :first-child { grid-column: 1 / -1; }
+}

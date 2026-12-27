@@ -65,7 +65,7 @@ const APPS = [
       "Find somewhere good to eat, and know you can trust it. FindResto shows every restaurant, café, pub and takeaway near you with the official hygiene rating, diet filters and honest reviews from diners who proved they ate there.",
     features: [
       "Every place to eat nearby, from open data, with distance, opening hours and directions",
-      "Official food hygiene ratings, with Google and Tripadvisor ratings side by side",
+      "Official food hygiene ratings, plus Google and Tripadvisor ratings side by side for members",
       "Vegetarian, vegan, halal and kosher filters, plus allergen checks that owners confirm",
       "Reviews count only after a receipt, order or staff scan is verified",
       "One loyalty card that works at participating FindResto restaurants",
@@ -107,7 +107,7 @@ export default function Products() {
       </section>
 
       <section className="section">
-        <div className="container" style={{ maxWidth: "860px" }}>
+        <div className="container">
           {APPS.map((app) => (
             <div className="service-detail product-card" id={app.folder} key={app.folder}>
               <img

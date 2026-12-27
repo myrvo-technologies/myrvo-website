@@ -91,7 +91,7 @@ export default function Contact() {
       </section>
 
       <section className="section">
-        <div className="container" style={{ maxWidth: "1000px" }}>
+        <div className="container">
           <div className="contact-grid">
             <div className="contact-info">
               <div className="contact-item">
@@ -149,7 +149,7 @@ export default function Contact() {
                         href={s.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        aria-label={`Myrvo Technologies on ${s.name}`}
+                        aria-label={`MYRVO Technologies on ${s.name}`}
                       >
                         <Icon name={s.icon} size={18} />
                         <span>{s.name}</span>
@@ -168,7 +168,7 @@ export default function Contact() {
                         href={r.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        aria-label={`Review Myrvo Technologies on ${r.name}`}
+                        aria-label={`Review MYRVO Technologies on ${r.name}`}
                       >
                         <Icon name="star" size={18} />
                         <span>{r.name}</span>

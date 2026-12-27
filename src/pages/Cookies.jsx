@@ -9,14 +9,14 @@ export default function Cookies() {
         <div className="container">
           <span className="eyebrow">Legal</span>
           <h1>Cookie Policy</h1>
-          <p>Last updated: 10 December 2026</p>
+          <p>Last updated: 27 December 2026</p>
         </div>
       </section>
 
       <section className="section">
         <div className="container legal-doc">
           <p>
-            This Cookie Policy explains how Myrvo Technologies Ltd uses cookies
+            This Cookie Policy explains how MYRVO Technologies Ltd uses cookies
             and similar tracking technologies on our website.
           </p>
 

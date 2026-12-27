@@ -18,8 +18,8 @@ Slogan: Innovate. Build. Deliver.
 - [About](https://myrvo.tech/about): who we are and our values
 - [FAQ](https://myrvo.tech/faq): answers about services, costs, timelines, Android and iPhone apps, AI and starting a project
 - [Guides](https://myrvo.tech/guides): plain guides for small businesses on apps, websites and AI
-- [Our Products](https://myrvo.tech/products): apps built and published by Myrvo, including Mhare AI, Life in 22 Taps and FindResto
-- [Careers](https://myrvo.tech/careers): working with Myrvo
+- [Our Products](https://myrvo.tech/products): apps built and published by MYRVO, including Mhare AI, Life in 22 Taps and FindResto
+- [Careers](https://myrvo.tech/careers): working with MYRVO
 - [Contact](https://myrvo.tech/contact): how to start a project
 
 ## Guides
@@ -59,7 +59,7 @@ MYRVO is pronounced as MEER-voh.
 
 ### Where is MYRVO Technologies based?
 
-MYRVO Technologies Ltd is a UK company registered in Leamington Spa, Warwickshire. We work with clients online, across the UK and internationally, so you can work with us wherever you are.
+MYRVO Technologies Ltd is a UK company registered in England and Wales, with its registered office in Leamington Spa, Warwickshire. We work with clients online, across the UK and internationally, so you can work with us wherever you are.
 
 ### How much does a website or mobile app cost?
 
@@ -83,7 +83,7 @@ A website tells people about your business and helps them contact you. A web por
 
 ### How do I start a project with MYRVO Technologies?
 
-Send us a message through the Contact page with a short description of your idea. We usually respond within a day to arrange a call and talk through what you need.
+Send us a message through the Contact page with a short description of your idea. We reply within 24 hours, Monday to Friday, to arrange a call and talk through what you need.
 
 ## Legal
 

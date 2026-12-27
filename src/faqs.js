@@ -12,7 +12,7 @@ const FAQS = [
   },
   {
     q: "Where is MYRVO Technologies based?",
-    a: "MYRVO Technologies Ltd is a UK company registered in Leamington Spa, Warwickshire. We work with clients online, across the UK and internationally, so you can work with us wherever you are.",
+    a: "MYRVO Technologies Ltd is a UK company registered in England and Wales, with its registered office in Leamington Spa, Warwickshire. We work with clients online, across the UK and internationally, so you can work with us wherever you are.",
   },
   {
     q: "How much does a website or mobile app cost?",
@@ -40,7 +40,7 @@ const FAQS = [
   },
   {
     q: "How do I start a project with MYRVO Technologies?",
-    a: "Send us a message through the Contact page with a short description of your idea. We usually respond within a day to arrange a call and talk through what you need.",
+    a: "Send us a message through the Contact page with a short description of your idea. We reply within 24 hours, Monday to Friday, to arrange a call and talk through what you need.",
   },
 ];
 

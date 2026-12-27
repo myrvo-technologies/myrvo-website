@@ -38,9 +38,9 @@ export default function Footer() {
           <div className="footer-col">
             <h2 className="as-h4">Our Apps</h2>
             <ul>
+              <li><a href="https://mhareai.com/">Mhare AI</a></li>
               <li><a href="https://lifein22taps.com/">Life in 22 Taps</a></li>
               <li><a href="https://findresto.app/">FindResto</a></li>
-              <li><a href="https://mhareai.com/">Mhare AI</a></li>
             </ul>
           </div>
 
@@ -61,7 +61,7 @@ export default function Footer() {
                   key={s.name}
                   href={s.url}
                   className="social"
-                  aria-label={`Myrvo Technologies on ${s.name}`}
+                  aria-label={`MYRVO Technologies on ${s.name}`}
                   title={s.name}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -69,7 +69,7 @@ export default function Footer() {
                   <Icon name={s.icon} size={18} />
                 </a>
               ))}
-              <a href="mailto:info@myrvo.tech" className="social" aria-label="Email Myrvo Technologies">
+              <a href="mailto:info@myrvo.tech" className="social" aria-label="Email MYRVO Technologies">
                 <Icon name="mail" size={18} />
               </a>
             </div>
@@ -89,7 +89,7 @@ export default function Footer() {
 
         <div className="footer-bottom">
           <div>
-            <div>© {new Date().getFullYear()} Myrvo Technologies Ltd. All rights reserved.</div>
+            <div>© {new Date().getFullYear()} MYRVO Technologies Ltd. All rights reserved.</div>
             <div style={{ marginTop: "6px", fontSize: "0.8125rem", color: "var(--text-soft)" }}>
               MYRVO® is a registered trade mark (UK00004341520).
             </div>

@@ -16,7 +16,7 @@ export default function Careers() {
       <section className="page-hero">
         <div className="container">
           <span className="eyebrow">Join the team</span>
-          <h1>Build the future with Myrvo</h1>
+          <h1>Build the future with MYRVO</h1>
           <p className="pronounce">
             MYRVO pronounced as <strong>MEER-voh</strong>
           </p>
@@ -29,7 +29,7 @@ export default function Careers() {
       </section>
 
       <section className="section">
-        <div className="container" style={{ maxWidth: "720px" }}>
+        <div className="container">
           {/* Empty state */}
           <div
             style={{
@@ -58,7 +58,7 @@ export default function Careers() {
             <h2 style={{ fontSize: "1.5rem", marginBottom: "10px" }}>
               No open positions right now
             </h2>
-            <p style={{ maxWidth: "480px", margin: "0 auto 24px" }}>
+            <p style={{ margin: "0 auto 24px" }}>
               We're growing carefully and will be opening roles soon. If you'd
               like to be considered when we start hiring, send us a note.
             </p>

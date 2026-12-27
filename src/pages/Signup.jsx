@@ -55,7 +55,7 @@ export default function Signup() {
     <div className="auth-wrap">
       <div className="auth-card">
         <h1>Create your account</h1>
-        <p className="lead">Get started with Myrvo in seconds.</p>
+        <p className="lead">Get started with MYRVO in seconds.</p>
 
         {!isFirebaseConfigured && (
           <div className="form-success" style={{ background: "#fef3c7", borderColor: "#fde68a", color: "#92400e" }}>

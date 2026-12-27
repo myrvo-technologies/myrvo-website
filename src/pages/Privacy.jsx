@@ -9,21 +9,21 @@ export default function Privacy() {
         <div className="container">
           <span className="eyebrow">Legal</span>
           <h1>Privacy Policy</h1>
-          <p>Last updated: 10 December 2026</p>
+          <p>Last updated: 27 December 2026</p>
         </div>
       </section>
 
       <section className="section">
         <div className="container legal-doc">
           <p>
-            Myrvo Technologies Ltd ("we", "us", "our") is committed to protecting
+            MYRVO Technologies Ltd ("we", "us", "our") is committed to protecting
             and respecting your privacy. This policy explains how we collect and
             use personal information when you visit our website or contact us.
           </p>
 
           <h2>1. Who we are</h2>
           <p>
-            Myrvo Technologies Ltd is a company registered in England &amp; Wales
+            MYRVO Technologies Ltd is a company registered in England &amp; Wales
             (company number 17034685). Our registered office is at Chandos
             Business Centre, 87A Warwick Street, Leamington Spa, Warwickshire,
             CV32 4RJ. For any

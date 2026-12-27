@@ -7,21 +7,21 @@ export default function Terms() {
         <div className="container">
           <span className="eyebrow">Legal</span>
           <h1>Terms of Service</h1>
-          <p>Last updated: 10 December 2026</p>
+          <p>Last updated: 27 December 2026</p>
         </div>
       </section>
 
       <section className="section">
         <div className="container legal-doc">
           <p>
-            Welcome to Myrvo Technologies. These terms ("Terms") govern your use
+            Welcome to MYRVO Technologies. These terms ("Terms") govern your use
             of our website and services. By accessing or using our website, you
             agree to be bound by these Terms.
           </p>
 
           <h2>1. About us</h2>
           <p>
-            Myrvo Technologies Ltd is a company registered in England &amp; Wales
+            MYRVO Technologies Ltd is a company registered in England &amp; Wales
             (company number 17034685), with registered office at Chandos Business
             Centre, 87A Warwick Street, Leamington Spa, Warwickshire, CV32 4RJ.
           </p>
@@ -40,7 +40,7 @@ export default function Terms() {
           <h2>3. Intellectual property</h2>
           <p>
             All content on this website — including text, graphics, logos,
-            images, and code — is the property of Myrvo Technologies Ltd or its
+            images, and code — is the property of MYRVO Technologies Ltd or its
             licensors and is protected by UK and international copyright laws.
             You may not reproduce, distribute, or modify any content without our
             prior written permission.
@@ -70,7 +70,7 @@ export default function Terms() {
 
           <h2>6. Limitation of liability</h2>
           <p>
-            To the maximum extent permitted by law, Myrvo Technologies Ltd is
+            To the maximum extent permitted by law, MYRVO Technologies Ltd is
             not liable for any indirect, incidental, or consequential damages
             arising from your use of the website. Nothing in these Terms
             excludes liability for death, personal injury caused by negligence,

@@ -52,7 +52,7 @@ export default function Login() {
     <div className="auth-wrap">
       <div className="auth-card">
         <h1>Welcome back</h1>
-        <p className="lead">Sign in to your Myrvo account.</p>
+        <p className="lead">Sign in to your MYRVO account.</p>
 
         {!isFirebaseConfigured && (
           <div className="form-success" style={{ background: "#fef3c7", borderColor: "#fde68a", color: "#92400e" }}>

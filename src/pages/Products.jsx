@@ -92,22 +92,24 @@ export default function Products() {
     <>
       <section className="page-hero">
         <div className="container">
-          <span className="eyebrow">Built by Myrvo</span>
+          <span className="eyebrow">Built by MYRVO</span>
           <h1>Our Products</h1>
-          <p className="pronounce">
-            MYRVO pronounced as <strong>MEER-voh</strong>
-          </p>
-          <p>
-            Alongside client work, we design, build and publish our own apps.
-            They are made with the same care we bring to every project.
-          </p>
+          <p>Three apps we designed, built and published ourselves.</p>
+          <nav className="jump-chips" aria-label="Jump to an app">
+            {APPS.map((app) => (
+              <a href={`#${app.folder}`} key={app.folder}>
+                <img src={`/app-images/${app.folder}/icon.webp`} alt="" width="28" height="28" />
+                {app.name.split(":")[0]}
+              </a>
+            ))}
+          </nav>
         </div>
       </section>
 
       <section className="section">
         <div className="container" style={{ maxWidth: "860px" }}>
           {APPS.map((app) => (
-            <div className="service-detail product-card" key={app.folder}>
+            <div className="service-detail product-card" id={app.folder} key={app.folder}>
               <img
                 className="product-icon"
                 src={`/app-images/${app.folder}/icon.webp`}

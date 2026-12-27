@@ -9,7 +9,8 @@ const dist = path.join(root, "dist");
 const SITE = "https://myrvo.tech";
 
 // Public pages only. Login, signup and dashboard stay as the plain app.
-const ROUTES = ["/", "/about", "/services", "/careers", "/products", "/contact", "/privacy", "/terms", "/cookies"];
+const GUIDE_SLUGS = ["app-development-cost-uk", "website-or-app-small-business", "publish-app-google-play", "ai-customer-data-uk-gdpr"];
+const ROUTES = ["/", "/about", "/services", "/careers", "/products", "/guides", ...GUIDE_SLUGS.map((s) => `/guides/${s}`), "/faq", "/contact", "/privacy", "/terms", "/cookies"];
 
 const { render } = await import(pathToFileURL(path.join(root, "dist-ssr", "entry-server.js")).href);
 const template = fs.readFileSync(path.join(dist, "index.html"), "utf8");
@@ -38,7 +39,11 @@ for (const route of ROUTES) {
   page = page
     .replace(/(<meta property="og:url" content=")[^"]*"/, `$1${url}"`)
     .replace("</head>", `  <link rel="canonical" href="${url}" />\n  </head>`);
-  const file = route === "/" ? "index.html" : `${route.slice(1)}.html`;
+  // A route with pages under it (like /guides) is written as a folder index,
+  // so /guides and /guides/<slug> never clash on Vercel.
+  const hasChildren = ROUTES.some((r) => r !== route && route !== "/" && r.startsWith(route + "/"));
+  const file = route === "/" ? "index.html" : hasChildren ? `${route.slice(1)}/index.html` : `${route.slice(1)}.html`;
+  fs.mkdirSync(path.dirname(path.join(dist, file)), { recursive: true });
   fs.writeFileSync(path.join(dist, file), page);
   console.log(`prerendered ${route} -> dist/${file}`);
 }

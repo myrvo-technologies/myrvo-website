@@ -16,9 +16,17 @@ Slogan: Innovate. Build. Deliver.
 - [Home](https://myrvo.tech/): overview of the studio and what we do
 - [Services](https://myrvo.tech/services): web development, web portals and platforms, mobile app development, AI systems, cloud SaaS, UI/UX design, automation tools, and interactive and entertainment apps
 - [About](https://myrvo.tech/about): who we are and our values
+- [FAQ](https://myrvo.tech/faq): answers about services, costs, timelines, Android and iPhone apps, AI and starting a project
+- [Guides](https://myrvo.tech/guides): plain guides for small businesses on apps, websites and AI
 - [Our Products](https://myrvo.tech/products): apps built and published by Myrvo, including Mhare AI, Life in 22 Taps and FindResto
 - [Careers](https://myrvo.tech/careers): working with Myrvo
 - [Contact](https://myrvo.tech/contact): how to start a project
+
+## Guides
+- [How much does an app cost in the UK in 2027?](https://myrvo.tech/guides/app-development-cost-uk): typical UK ranges are about £15,000 to £40,000 for a simple app, £40,000 to £100,000 for a mid-range business app and £100,000+ for complex platforms; budget 15 to 25 percent a year for maintenance
+- [Website or app: which does a small business need?](https://myrvo.tech/guides/website-or-app-small-business): a website comes first; an app makes sense for frequent use or phone features; an installable web app (PWA) sits in between
+- [How to get your app onto Google Play](https://myrvo.tech/guides/publish-app-google-play): $25 one-time registration; personal accounts created after 13 November 2023 need a 14-day closed test with at least 12 testers; store listing checklist
+- [Using AI safely with customer data](https://myrvo.tech/guides/ai-customer-data-uk-gdpr): UK GDPR applies to small businesses; share the minimum, check tool data terms, tell customers, keep a human in charge
 
 ## Our apps
 
@@ -63,7 +71,7 @@ It depends on the size of the project. A simple business website is much quicker
 
 ### Do you build apps for both Android and iOS?
 
-Yes. We build cross-platform apps with React Native, so one app works on both Android and iOS, and we can publish it to Google Play and the App Store for you.
+Yes. We build cross-platform apps with one shared codebase where possible, so features reach Android and iPhone at once, and we can publish it to Google Play and the App Store for you.
 
 ### Can you add AI to my existing website or software?
 

@@ -5,11 +5,12 @@ import InstallApp from "./InstallApp.jsx";
 
 const LINKS = [
   { to: "/", label: "Home" },
-  { to: "/about", label: "About" },
   { to: "/services", label: "Services" },
-  { to: "/careers", label: "Careers" },
   { to: "/products", label: "Our Products" },
+  { to: "/about", label: "About" },
   { to: "/contact", label: "Contact" },
+  { to: "/faq", label: "FAQ" },
+  { to: "/guides", label: "Guides" },
 ];
 
 export default function Navbar() {

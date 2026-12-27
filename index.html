@@ -79,7 +79,14 @@
         "operatingSystem": "Android 8.0 or later",
         "applicationCategory": "UtilitiesApplication",
         "installUrl": "https://play.google.com/store/apps/details?id=com.lifetaps.app",
-        "publisher": { "@type": "Organization", "name": "Myrvo Technologies Ltd", "url": "https://myrvo.tech/" }
+        "offers": {
+          "@type": "Offer",
+          "price": "0.99",
+          "priceCurrency": "GBP",
+          "description": "One-time purchase on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.lifetaps.app"
+        },
+        "publisher": { "@id": "https://myrvo.tech/#organization" }
       }
     </script>
 
@@ -88,11 +95,29 @@
         "@context": "https://schema.org",
         "@type": "MobileApplication",
         "@id": "https://findresto.app/#app",
-        "name": "FindResto: Food Hygiene",
+        "name": "FindResto™: Food Hygiene",
+        "alternateName": "FindResto",
         "url": "https://findresto.app/",
-        "operatingSystem": "Android",
-        "applicationCategory": "TravelApplication",
+        "operatingSystem": "Android 7.0 or later",
+        "applicationCategory": "LifestyleApplication",
+        "applicationSubCategory": "Restaurant finder",
         "installUrl": "https://play.google.com/store/apps/details?id=com.myrvo.findresto",
+        "offers": [
+          {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "GBP",
+            "description": "Free to download on Google Play",
+            "url": "https://play.google.com/store/apps/details?id=com.myrvo.findresto"
+          },
+          {
+            "@type": "Offer",
+            "name": "FindResto Member",
+            "price": "14.99",
+            "priceCurrency": "GBP",
+            "description": "Optional yearly membership, auto-renewing"
+          }
+        ],
         "publisher": { "@id": "https://myrvo.tech/#organization" }
       }
     </script>
@@ -107,6 +132,13 @@
         "operatingSystem": "Android, iOS, Web",
         "applicationCategory": "BusinessApplication",
         "installUrl": "https://play.google.com/store/apps/details?id=com.myrvo.mhareai",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "GBP",
+          "description": "Free on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.myrvo.mhareai"
+        },
         "publisher": { "@id": "https://myrvo.tech/#organization" }
       }
     </script>

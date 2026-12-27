@@ -5,62 +5,74 @@ import Icon from "../components/Icon.jsx";
 const VALUES = [
   {
     icon: "lightbulb",
-    title: "Innovation first",
-    desc: "We push boundaries with modern tools and creative engineering to build what's next.",
+    title: "Plain and honest",
+    desc: "Clear quotes, no jargon, and advice on what you actually need, even when that is less.",
   },
   {
     icon: "shield",
     title: "Built to last",
-    desc: "Every product is engineered for reliability, security, and long-term maintainability.",
+    desc: "Secure, reliable software that is easy to maintain long after launch.",
   },
   {
     icon: "users",
     title: "Partners, not vendors",
-    desc: "We treat your business like our own and stay invested long after launch.",
+    desc: "You deal directly with the founder, from the first call to launch and beyond.",
   },
 ];
 
+const FACTS = [
+  { k: "2026", v: "Founded in Leamington Spa" },
+  { k: "3", v: "Apps live on Google Play" },
+  { k: "17034685", v: "UK company number" },
+  { k: "MYRVO®", v: "Registered UK trade mark" },
+];
+
 export default function About() {
-  usePageMeta("About", "About MYRVO® Technologies (pronounced as MEER-voh): a focused software studio in Leamington Spa building AI, SaaS, web and mobile products.");
+  usePageMeta("About", "About MYRVO® Technologies (pronounced as MEER-voh): a UK software studio in Leamington Spa, founded in 2026 by Hitesh Biyani, building AI, web and mobile products.");
   return (
     <>
       <section className="page-hero">
         <div className="container">
-          <span className="eyebrow">About Myrvo Technologies</span>
-          <h1>We turn ideas into powerful digital experiences.</h1>
-          <p className="pronounce">
-            MYRVO pronounced as <strong>MEER-voh</strong>
-          </p>
+          <span className="eyebrow">About</span>
+          <h1>A small studio that ships real products</h1>
           <p>
-            Founded to help businesses and startups transform ambitious ideas
-            into shipping products — combining creativity, engineering, and
-            craft.
+            MYRVO pronounced as <strong className="brand-text">MEER-voh</strong>. We help growing
+            businesses turn ideas into software people enjoy using.
           </p>
         </div>
       </section>
 
-      <section className="section" style={{ background: "#ffffff" }}>
-        <div className="container about-centered">
-          <span className="eyebrow">Our story</span>
-          <h2>From an idea to a studio.</h2>
-          <p>
-            Myrvo started with a simple belief: small, focused teams can build
-            software that out-competes bloated engineering orgs. We work with
-            founders and growing businesses to design, build and launch digital
-            products end-to-end.
-          </p>
-          <p>
-            From AI-powered tools to mobile apps and cloud platforms — every
-            project gets the same craftsmanship.
-          </p>
+      <section className="section">
+        <div className="container about-split">
+          <div>
+            <span className="eyebrow">Our story</span>
+            <h2>Founded to build, not just advise</h2>
+            <p>
+              MYRVO Technologies was founded in 2026 by Hitesh Biyani in Leamington Spa. We design,
+              build and launch websites, apps and AI tools for growing businesses, end to end.
+            </p>
+            <p>
+              We also build and publish our own apps, Mhare AI, FindResto and Life in 22 Taps, so
+              the advice we give comes from shipping real products, not theory.
+            </p>
+            <Link to="/products" className="btn btn-outline">See our apps</Link>
+          </div>
+          <ul className="about-facts">
+            {FACTS.map((f) => (
+              <li key={f.v}>
+                <strong>{f.k}</strong>
+                <span>{f.v}</span>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
-      <section className="section" style={{ background: "var(--bg-muted)" }}>
+      <section className="section section-muted reveal">
         <div className="container">
           <div className="section-head">
-            <span className="eyebrow">What we stand for</span>
-            <h2>Our values</h2>
+            <span className="eyebrow">How we work</span>
+            <h2>What you can expect</h2>
           </div>
           <div className="values-grid">
             {VALUES.map((v) => (
@@ -76,15 +88,15 @@ export default function About() {
         </div>
       </section>
 
-      <section className="cta-banner">
+      <section className="cta-banner reveal">
         <div className="container">
           <div className="cta-card">
             <div>
-              <h2>Want to know more?</h2>
-              <p>Reach out — we'd love to talk about what you're building.</p>
+              <h2>Want to talk about your idea?</h2>
+              <p>We reply within 24 hours, Monday to Friday.</p>
             </div>
             <Link to="/contact" className="btn btn-primary btn-lg">
-              Contact Us
+              Start a Project
             </Link>
           </div>
         </div>

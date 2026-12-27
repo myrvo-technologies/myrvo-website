@@ -11,6 +11,11 @@ import Services from "./pages/Services.jsx";
 import Careers from "./pages/Careers.jsx";
 import Contact from "./pages/Contact.jsx";
 import Products from "./pages/Products.jsx";
+import Guides from "./pages/Guides.jsx";
+import Guide from "./pages/Guide.jsx";
+import Faq from "./pages/Faq.jsx";
+import MobileCta from "./components/MobileCta.jsx";
+import Reveal from "./components/Reveal.jsx";
 import Login from "./pages/Login.jsx";
 import Signup from "./pages/Signup.jsx";
 import Dashboard from "./pages/Dashboard.jsx";
@@ -31,6 +36,9 @@ export default function App() {
           <Route path="/services" element={<Services />} />
           <Route path="/careers" element={<Careers />} />
           <Route path="/products" element={<Products />} />
+          <Route path="/guides" element={<Guides />} />
+          <Route path="/guides/:slug" element={<Guide />} />
+          <Route path="/faq" element={<Faq />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/login" element={<Login />} />
           <Route path="/signup" element={<Signup />} />
@@ -48,6 +56,8 @@ export default function App() {
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
+      <MobileCta />
+      <Reveal />
       <Footer />
     </AuthProvider>
   );

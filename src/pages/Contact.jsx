@@ -1,6 +1,7 @@
 import usePageMeta from "../usePageMeta.js";
 import { useState } from "react";
 import Icon from "../components/Icon.jsx";
+import { Link } from "react-router-dom";
 import SOCIALS from "../socials.js";
 import REVIEW_SITES from "../reviews.js";
 
@@ -8,7 +9,7 @@ const WEB3FORMS_ENDPOINT = "https://api.web3forms.com/submit";
 const ACCESS_KEY = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY;
 
 export default function Contact() {
-  usePageMeta("Contact", "Contact MYRVO® Technologies at info@myrvo.tech. Tell us about your project and we'll reply within one business day.");
+  usePageMeta("Contact", "Contact MYRVO® Technologies at info@myrvo.tech. Tell us about your project and we'll reply within 24 hours.");
   const [form, setForm] = useState({ name: "", email: "", message: "" });
   const [errors, setErrors] = useState({});
   const [sent, setSent] = useState(false);
@@ -83,12 +84,9 @@ export default function Contact() {
     <>
       <section className="page-hero">
         <div className="container">
-          <span className="eyebrow">Get in touch</span>
-          <h1>Let's start a conversation</h1>
-          <p>
-            Tell us about your project, your goals, or just say hi. We typically
-            reply within one business day.
-          </p>
+          <span className="eyebrow">Contact</span>
+          <h1>Let's talk about your idea</h1>
+          <p>Send a short message below. We reply within 24 hours, Monday to Friday.</p>
         </div>
       </section>
 
@@ -135,6 +133,9 @@ export default function Contact() {
                 </h2>
                 <p style={{ fontSize: "0.875rem", color: "var(--text-soft)", margin: 0 }}>
                   We aim to reply to every message within 24 hours, Monday to Friday.
+                </p>
+                <p style={{ fontSize: "0.875rem", color: "var(--text-soft)", margin: "8px 0 0" }}>
+                  Questions first? See our <Link to="/faq">FAQ</Link>.
                 </p>
               </div>
 

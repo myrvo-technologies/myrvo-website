@@ -1847,3 +1847,13 @@ sup.tm { font-size: 0.55em; vertical-align: super; line-height: 0; margin-left: 
 
 /* Hide the phone "Start a Project" bar while the menu is open (the menu has its own button) */
 body:has(.mobile-menu.open) .mobile-cta { display: none; }
+
+/* Account page (/dashboard) */
+.account-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+.account-details { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 32px 0 48px; }
+.account-details > div { padding: 18px 20px; border: 1px solid var(--border); border-radius: var(--r-lg); background: var(--bg); }
+.account-details dt { font-size: .8125rem; text-transform: uppercase; letter-spacing: .06em; color: var(--text-soft); margin-bottom: 6px; }
+.account-details dd { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+.account-sub { font-size: 1.375rem; margin-bottom: 16px; }
+.account-help { margin-top: 32px; color: var(--text-soft); font-size: .9375rem; }
+.account-help a { color: var(--brand); }

@@ -1,12 +1,40 @@
+import { Link, useNavigate } from "react-router-dom";
 import usePageMeta from "../usePageMeta.js";
-import { useNavigate } from "react-router-dom";
 import { useAuth } from "../AuthContext.jsx";
 
+const fmt = (d) =>
+  d ? new Date(d).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }) : null;
+
+const PROVIDERS = { "google.com": "Google", "apple.com": "Apple", password: "Email and password" };
+
+const NEXT = [
+  {
+    to: "/contact",
+    title: "Start a project",
+    text: "Tell us about the website, app or AI tool you need. We reply within 24 hours, Monday to Friday.",
+    more: "Start a Project →",
+  },
+  {
+    to: "/products",
+    title: "Try our apps",
+    text: "Mhare AI, Life in 22 Taps and FindResto™, built and published by MYRVO.",
+    more: "See our apps →",
+  },
+  {
+    to: "/guides",
+    title: "Read the guides",
+    text: "Straight answers on app costs, websites or apps, Google Play and using AI safely.",
+    more: "Browse guides →",
+  },
+];
+
 export default function Dashboard() {
-  usePageMeta("Dashboard");
+  usePageMeta("Your account");
   const { user, logout } = useAuth();
   const navigate = useNavigate();
-  const name = user?.displayName || user?.email || "there";
+  const name = user?.displayName || "there";
+  const provider = PROVIDERS[user?.providerData?.[0]?.providerId] || "Email";
+  const since = fmt(user?.metadata?.creationTime);
 
   const handleLogout = async () => {
     await logout();
@@ -16,69 +44,52 @@ export default function Dashboard() {
   return (
     <section className="section">
       <div className="container">
-        <div
-          style={{
-            display: "flex",
-            justifyContent: "space-between",
-            alignItems: "flex-start",
-            gap: "16px",
-            flexWrap: "wrap",
-          }}
-        >
+        <div className="account-head">
           <div>
-            <span className="eyebrow">Dashboard</span>
+            <span className="eyebrow">Your account</span>
             <h1>Welcome back, {name}.</h1>
-            <p style={{ maxWidth: "640px", marginTop: "12px" }}>
-              This is the protected area. It's gated by Firebase Auth and ready
-              for the SaaS product you'll build on top of it — project tracking,
-              AI tools, analytics, billing.
-            </p>
           </div>
           <button onClick={handleLogout} className="btn btn-outline">
             Log out
           </button>
         </div>
 
-        <div className="dash-grid">
-          <div className="dash-card">
-            <div className="label">Active Projects</div>
-            <div className="value">—</div>
-            <div className="delta" style={{ color: "var(--text-faint)" }}>
-              Connect Firestore to populate
-            </div>
+        <dl className="account-details">
+          <div>
+            <dt>Name</dt>
+            <dd>{user?.displayName || "Not set"}</dd>
           </div>
-          <div className="dash-card">
-            <div className="label">Team Members</div>
-            <div className="value">—</div>
-            <div className="delta" style={{ color: "var(--text-faint)" }}>
-              Connect Firestore to populate
-            </div>
+          <div>
+            <dt>Email</dt>
+            <dd>{user?.email || "Not set"}</dd>
           </div>
-          <div className="dash-card">
-            <div className="label">Monthly Revenue</div>
-            <div className="value">—</div>
-            <div className="delta" style={{ color: "var(--text-faint)" }}>
-              Connect Stripe to populate
-            </div>
+          <div>
+            <dt>Signed in with</dt>
+            <dd>{provider}</dd>
           </div>
+          {since && (
+            <div>
+              <dt>Member since</dt>
+              <dd>{since}</dd>
+            </div>
+          )}
+        </dl>
+
+        <h2 className="account-sub">What would you like to do?</h2>
+        <div className="guide-grid">
+          {NEXT.map((n) => (
+            <Link to={n.to} className="guide-card" key={n.to}>
+              <h3>{n.title}</h3>
+              <p>{n.text}</p>
+              <span className="guide-more">{n.more}</span>
+            </Link>
+          ))}
         </div>
 
-        <div
-          style={{
-            marginTop: "48px",
-            padding: "28px",
-            background: "var(--bg-muted)",
-            borderRadius: "var(--r-xl)",
-          }}
-        >
-          <h3 style={{ marginBottom: "10px" }}>Next steps</h3>
-          <ul style={{ margin: 0, paddingLeft: "20px", color: "var(--text-soft)", lineHeight: 2 }}>
-            <li>Show the Login + Sign Up buttons in the navbar (edit <code>src/components/Navbar.jsx</code>)</li>
-            <li>Wire Firestore to persist real project data</li>
-            <li>Add Stripe for subscription billing</li>
-            <li>Build your admin panel and user-management UI</li>
-          </ul>
-        </div>
+        <p className="account-help">
+          Need to change your details or delete your account? Email{" "}
+          <a href="mailto:info@myrvo.tech">info@myrvo.tech</a> and we will sort it within 5 working days.
+        </p>
       </div>
     </section>
   );

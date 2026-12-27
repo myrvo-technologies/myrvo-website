@@ -1,6 +1,7 @@
 import { Link, useNavigate } from "react-router-dom";
 import usePageMeta from "../usePageMeta.js";
 import { useAuth } from "../AuthContext.jsx";
+import ProjectBrief from "../components/ProjectBrief.jsx";
 
 const fmt = (d) =>
   d ? new Date(d).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }) : null;
@@ -8,12 +9,6 @@ const fmt = (d) =>
 const PROVIDERS = { "google.com": "Google", "apple.com": "Apple", password: "Email and password" };
 
 const NEXT = [
-  {
-    to: "/contact",
-    title: "Start a project",
-    text: "Tell us about the website, app or AI tool you need. We reply within 24 hours, Monday to Friday.",
-    more: "Start a Project →",
-  },
   {
     to: "/products",
     title: "Try our apps",
@@ -75,7 +70,9 @@ export default function Dashboard() {
           )}
         </dl>
 
-        <h2 className="account-sub">What would you like to do?</h2>
+        <ProjectBrief user={user} />
+
+        <h2 className="account-sub account-more">More from MYRVO</h2>
         <div className="guide-grid">
           {NEXT.map((n) => (
             <Link to={n.to} className="guide-card" key={n.to}>

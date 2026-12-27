@@ -1857,3 +1857,23 @@ body:has(.mobile-menu.open) .mobile-cta { display: none; }
 .account-sub { font-size: 1.375rem; margin-bottom: 16px; }
 .account-help { margin-top: 32px; color: var(--text-soft); font-size: .9375rem; }
 .account-help a { color: var(--brand); }
+
+/* Project brief form on the account page */
+.brief-card { padding: 28px; border: 1px solid var(--border); border-radius: var(--r-xl); background: var(--bg); box-shadow: 0 1px 3px rgba(15, 23, 42, .06); }
+.brief-intro { color: var(--text-soft); margin: 0 0 24px; }
+.brief-error { background: #fee2e2; border-color: #fecaca; color: #991b1b; }
+.brief-fieldset { border: 0; padding: 0; margin: 0 0 20px; min-width: 0; }
+.brief-fieldset legend { font-weight: 600; font-size: .9375rem; margin-bottom: 10px; padding: 0; }
+.brief-chips { display: flex; flex-wrap: wrap; gap: 10px; }
+.brief-chip { display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; border: 1px solid var(--border); border-radius: 999px; cursor: pointer; font-size: .9375rem; user-select: none; transition: border-color .15s ease, background .15s ease; }
+.brief-chip input { position: absolute; opacity: 0; width: 0; height: 0; }
+.brief-chip:hover { border-color: var(--brand); }
+.brief-chip:focus-within { outline: 2px solid var(--brand); outline-offset: 2px; }
+.brief-chip.on { border-color: var(--brand); background: var(--brand); color: #fff; }
+.brief-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0 20px; }
+.brief-note { margin: 14px 0 0; font-size: .875rem; color: var(--text-soft); }
+.brief-note a { color: var(--brand); }
+.brief-steps { margin: 16px 0 24px; padding-left: 1.25rem; line-height: 1.9; }
+.account-more { margin-top: 48px; }
+@media (max-width: 520px) { .brief-card { padding: 20px; } }
+.account-more + .guide-grid { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }

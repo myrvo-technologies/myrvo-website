@@ -39,6 +39,10 @@ const FAQS = [
     a: "Yes. We build and publish our own apps on Google Play: Mhare AI: Shop Helper, Life in 22 Taps: App Organiser and FindResto™: Food Hygiene. You can see them on our Products page.",
   },
   {
+    q: "Is MYRVO Technologies connected to the Myrvo investment or earning app?",
+    a: "No. MYRVO Technologies Ltd is a UK software company registered in England and Wales (company number 17034685). We are not connected with any app called Myrvo that offers investments, earnings, crypto, USDT or device rentals, and we never ask anyone to deposit money. Our only apps are Mhare AI, Life in 22 Taps and FindResto, published on Google Play by MYRVO Technologies Ltd.",
+  },
+  {
     q: "How do I start a project with MYRVO Technologies?",
     a: "Send us a message through the Contact page with a short description of your idea. We reply within 24 hours, Monday to Friday, to arrange a call and talk through what you need.",
   },

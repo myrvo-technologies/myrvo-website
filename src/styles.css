@@ -1800,6 +1800,10 @@ sup.tm { font-size: 0.55em; vertical-align: super; line-height: 0; margin-left: 
 .jump-chips a:hover { border-color: var(--brand); }
 .jump-chips img { border-radius: 8px; }
 .product-card { scroll-margin-top: 96px; }
+.service-detail { scroll-margin-top: 96px; }
+.guide-related a { color: var(--brand); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.guide-related p { margin: 0; } .guide-related p + p { margin-top: 8px; }
+.guide-related { margin: 24px 0 8px; padding: 16px 20px; border-left: 3px solid var(--brand); background: var(--brand-soft); border-radius: 8px; }
 .about-split { display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: center; }
 .about-split p { color: var(--text-muted); line-height: 1.7; }
 .about-split .btn { margin-top: 8px; }

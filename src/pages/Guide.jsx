@@ -60,7 +60,8 @@ export default function Guide() {
           </nav>
           <h1>{g.title}</h1>
           <p className="guide-byline">
-            By Hitesh Biyani, Founder of MYRVO Technologies · {fmt(g.date)} · {g.readMins} min read
+            By Hitesh Biyani, Founder of MYRVO Technologies · {fmt(g.date)}
+            {g.updated && g.updated !== g.date ? <> · Updated {fmt(g.updated)}</> : null} · {g.readMins} min read
           </p>
         </div>
       </section>
@@ -88,6 +89,16 @@ export default function Guide() {
               ))}
             </div>
           ))}
+
+          {g.related?.length > 0 && (
+            <div className="guide-related">
+              {g.related.map((r) => (
+                <p key={r.to}>
+                  {r.before}<Link to={r.to}>{r.label}</Link>{r.after}
+                </p>
+              ))}
+            </div>
+          )}
 
           <h2>Frequently asked questions</h2>
           <div className="faq-list">

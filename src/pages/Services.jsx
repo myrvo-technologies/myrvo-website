@@ -6,6 +6,7 @@ import Icon from "../components/Icon.jsx";
 const SERVICES = [
   {
     icon: "code",
+    id: "websites",
     title: "Websites & portals",
     desc: "Fast, secure websites that are easy to find on Google, and portals where customers, members or staff sign in.",
     points: [
@@ -17,6 +18,7 @@ const SERVICES = [
   },
   {
     icon: "mobile",
+    id: "mobile-apps",
     title: "Mobile apps",
     desc: "Apps for Android and iPhone, from a first version to an app ready to grow, published to the stores for you.",
     points: [
@@ -28,6 +30,7 @@ const SERVICES = [
   },
   {
     icon: "robot",
+    id: "ai-automation",
     title: "AI & automation",
     desc: "AI that solves a real problem, and automation that removes the busywork your team repeats every week.",
     points: [
@@ -39,6 +42,7 @@ const SERVICES = [
   },
   {
     icon: "monitor",
+    id: "saas-design",
     title: "SaaS & design",
     desc: "Software products with sign-in, subscriptions and dashboards, designed to be clear and pleasant to use.",
     points: [
@@ -67,7 +71,7 @@ export default function Services() {
           <h2 className="sr-only">Our services</h2>
           <div className="service-detail-grid services-4">
             {SERVICES.map((s) => (
-              <div className="service-detail" key={s.title}>
+              <div className="service-detail" id={s.id} key={s.title}>
                 <div className="icon-tile">
                   <Icon name={s.icon} size={24} />
                 </div>

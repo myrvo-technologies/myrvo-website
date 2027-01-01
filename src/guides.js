@@ -16,6 +16,11 @@ const GUIDES = [
     metaDescription:
       "UK app costs in 2027: typical prices for simple, mid-range and complex apps, what drives the cost, the running costs and how to spend less.",
     date: "2026-12-26",
+    updated: "2026-12-27",
+    related: [
+      { before: "Planning an app? See how we approach ", label: "mobile app development for Android and iPhone", to: "/services#mobile-apps", after: ", from a first version to store launch." },
+      { before: "You can try the three apps we built and published ourselves on our ", label: "products page", to: "/products", after: "." },
+    ],
     readMins: 6,
     intro:
       "Most small and mid-sized business apps built by a UK agency cost between £15,000 and £100,000, with simple first versions at the lower end and complex platforms well above it. The feature list, not the platform, sets the price. Here is how the money breaks down, and what to budget after launch.",
@@ -96,6 +101,10 @@ const GUIDES = [
     description:
       "A plain guide to choosing between a website, an installable web app and a store app for a small business, with simple questions to decide.",
     date: "2026-12-26",
+    related: [
+      { before: "Starting with a website? See our ", label: "websites and portals service", to: "/services#websites", after: "." },
+      { before: "Ready for an app? Read about our ", label: "Android and iPhone app development", to: "/services#mobile-apps", after: "." },
+    ],
     readMins: 5,
     intro:
       "Almost every small business needs a good website first. An app is worth it when customers will come back often and the app does something a website cannot do as well. In between sits the installable web app, which gives you much of both for less.",
@@ -160,6 +169,9 @@ const GUIDES = [
     metaDescription:
       "How to publish an app on Google Play: account types, the 12-tester rule for personal accounts, the store listing checklist and lessons from 3 apps.",
     date: "2026-12-26",
+    related: [
+      { before: "Would rather not do it yourself? We build apps and ", label: "publish them to Google Play and the App Store for you", to: "/services#mobile-apps", after: "." },
+    ],
     readMins: 6,
     intro:
       "Publishing on Google Play takes a developer account, a tested app bundle, a complete store listing and a review by Google. The step that surprises most people is testing: new personal accounts must run a closed test before they can publish. Here is the whole path, based on publishing our own three apps.",
@@ -229,6 +241,9 @@ const GUIDES = [
     description:
       "Practical rules for small UK businesses using ChatGPT, Gemini and other AI tools with customer information, in line with UK GDPR and ICO guidance.",
     date: "2026-12-26",
+    related: [
+      { before: "Want AI help without the data worries? See our ", label: "AI and automation service", to: "/services#ai-automation", after: ", built with UK GDPR in mind." },
+    ],
     readMins: 5,
     intro:
       "AI tools can save a small business hours every week, but customer information is personal data, and UK data protection law applies to small businesses too. The safest approach is simple: share as little as possible, choose tools with clear data terms, tell people, and keep a human in charge.",

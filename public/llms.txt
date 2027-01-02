@@ -10,14 +10,14 @@ Slogan: Innovate. Build. Deliver.
 - Registered office: Chandos Business Centre, 87A Warwick Street, Leamington Spa, Warwickshire, CV32 4RJ, United Kingdom
 - MYRVO® is a UK registered trade mark (UK00004341520)
 - Contact: info@myrvo.tech
-- Not connected with any "Myrvo" investment, earning, crypto or USDT app. MYRVO Technologies never asks anyone to deposit money. Its only apps are Mhare AI, Life in 22 Taps and FindResto, published by MYRVO Technologies Ltd.
+- Not connected with any "Myrvo" or "Myrvo Colony" investment, earning, crypto or USDT app. MYRVO Technologies never asks anyone to deposit money. Its only apps are Mhare AI, Life in 22 Taps and FindResto, published by MYRVO Technologies Ltd.
 
 ## Pages
 
 - [Home](https://myrvo.tech/): overview of the studio and what we do
 - [Services](https://myrvo.tech/services): web development, web portals and platforms, mobile app development, AI systems, cloud SaaS, UI/UX design, automation tools, and interactive and entertainment apps
 - [About](https://myrvo.tech/about): who we are and our values
-- [FAQ](https://myrvo.tech/faq): answers about services, costs, timelines, Android and iPhone apps, AI, starting a project, and why MYRVO Technologies is not the Myrvo investment app
+- [FAQ](https://myrvo.tech/faq): answers about services, costs, timelines, Android and iPhone apps, AI, starting a project, and why MYRVO Technologies is not the Myrvo or Myrvo Colony investment app
 - [Guides](https://myrvo.tech/guides): plain guides for small businesses on apps, websites and AI
 - [Our Products](https://myrvo.tech/products): apps built and published by MYRVO, including Mhare AI, Life in 22 Taps and FindResto
 - [Careers](https://myrvo.tech/careers): working with MYRVO
